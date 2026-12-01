@@ -2,8 +2,23 @@
 
 import { useState } from "react";
 
-/** 文字列をクリップボードにコピーするボタン（配送先の住所など） */
-export default function CopyButton({ text, label = "コピー", className }: { text: string; label?: string; className?: string }) {
+/**
+ * 文字列をクリップボードにコピーするボタン（配送先の住所など）
+ *
+ * trackLocation を渡すと、コピーできたときに GA4 へ copy_address を送る（A-39・2026-12-01）。
+ * /boot-repair の＜配送先＞の枠が実際に使われたかを数えるため。値は link_location に入る。
+ */
+export default function CopyButton({
+  text,
+  label = "コピー",
+  className,
+  trackLocation,
+}: {
+  text: string;
+  label?: string;
+  className?: string;
+  trackLocation?: string;
+}) {
   const [done, setDone] = useState(false);
   const onClick = async () => {
     let ok = false;
@@ -23,6 +38,10 @@ export default function CopyButton({ text, label = "コピー", className }: { t
       document.body.removeChild(ta);
     }
     if (ok) {
+      if (trackLocation) {
+        const gtag = (window as unknown as { gtag?: (...args: unknown[]) => void }).gtag;
+        gtag?.("event", "copy_address", { link_location: trackLocation, page_path: location.pathname });
+      }
       setDone(true);
       setTimeout(() => setDone(false), 2000);
     }

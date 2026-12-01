@@ -18,7 +18,9 @@ const SHIP_ADDRESS = "〒651-2113 兵庫県神戸市西区伊川谷町有瀬846-
  * - 修復できなかった PC を再インストールする場合の料金（問い合わせ時に別途案内）
  */
 
-const title = "Windows 11が起動しない「自動修復」ループの修理｜データそのまま・16,500円";
+// 2026-12-01（A-40）: 画面のエラー文言そのままの検索（11月 1,116表示・8.4位）が増えたため、文言をタイトルの先頭に入れた。
+// 旧: "Windows 11が起動しない「自動修復」ループの修理｜データそのまま・16,500円"
+const title = "「デバイスで問題が発生したため修復できませんでした」で起動しないWindows 11の修理｜データそのまま・16,500円";
 const description =
   "「自動修復を準備しています」「PC を診断中」のあと「デバイスで問題が発生したため、修復できませんでした」と出て起動しないWindows 11を、初期化せずデータを残したまま修復します。修理料金16,500円（税込）、直らなければ料金はかかりません。持ち込み・配送修理に対応。";
 
@@ -117,7 +119,7 @@ export default function BootRepairPage() {
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }} />
       <PageHero
         sub="WINDOWS 11 BOOT REPAIR"
-        title="「修復できませんでした」と出て起動しないパソコン、ご相談ください"
+        title="「デバイスで問題が発生したため、修復できませんでした」と出て起動しないパソコン、ご相談ください"
         lead="Windows 11 の自動修復ループを、初期化せず・データそのままで修復します。修理料金16,500円（税込）、直らなければ料金はかかりません。"
         crumb="Windows 11 起動しない（自動修復ループ）"
       />
@@ -157,7 +159,7 @@ export default function BootRepairPage() {
               <p className="boot-repair__ship-line">兵庫県神戸市西区伊川谷町有瀬846-10<br />ギャラリエ1F</p>
               <p className="boot-repair__ship-name">BULLCOM（ブルコム）宛</p>
               <p className="boot-repair__ship-tel">TEL 078-912-2656</p>
-              <CopyButton text={SHIP_ADDRESS} label="配送先をコピー" className="boot-repair__ship-copy" />
+              <CopyButton text={SHIP_ADDRESS} label="配送先をコピー" className="boot-repair__ship-copy" trackLocation="boot-repair-shipping" />
             </div>
             <ol className="boot-repair__ship-steps">
               <li><strong>送る前に</strong>、お電話・LINE・フォームでご連絡ください</li>
