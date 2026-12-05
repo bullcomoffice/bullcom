@@ -26,11 +26,20 @@ jobs:
       - name: Install dependencies
         run: npm ci
 
+      # 失敗したら30秒おいて1回だけやり直す。
+      # 2026-12-05、Google Fonts（next/font/google）の取得が一時的に失敗してビルドが止まり、
+      # デプロイも SNS 投稿も走らなかった（やり直したら通った）。その再発防止。
+      # 2回目も失敗したら、本当にコードが壊れているとみてジョブを失敗にする。
       - name: Build
         env:
           MICROCMS_SERVICE_DOMAIN: ${{ secrets.MICROCMS_SERVICE_DOMAIN }}
           MICROCMS_API_KEY: ${{ secrets.MICROCMS_API_KEY }}
-        run: npm run build
+        run: |
+          if npm run build; then exit 0; fi
+          echo "::warning::ビルドが失敗したので、30秒後に1回だけやり直します"
+          sleep 30
+          rm -rf .next
+          npm run build
 
       - name: Deploy to Cloudflare Workers
         env:
