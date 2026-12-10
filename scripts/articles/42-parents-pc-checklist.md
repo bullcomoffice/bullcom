@@ -2,7 +2,7 @@
 title: 実家のパソコンを帰省時に見てあげるチェックリスト
 category: チュートリアル
 publish: false
-publishAt: 2026-12-11 09:00
+publishAt: 2026-12-22 09:00
 id: hc01ziob650
 ---
 

@@ -586,5 +586,19 @@
     "l1": "メモリ8GBでも",
     "l2": "26H2で速くなる？",
     "l3": "実測から分かったこと"
+  },
+  {
+    "id": "spfpw-ur_8ur",
+    "img": "Close-up of an office desk with a laptop showing a blurred sign-in screen and a smartphone with an authentication app beside it, a small open padlock, dramatic side lighting, no text, no logos",
+    "l1": "二段階認証",
+    "l2": "外したままに注意",
+    "l3": "被害の約4割で一時解除"
+  },
+  {
+    "id": "d7q_6258n9i",
+    "img": "Small office server rack with a tower server and network switch, blue indicator lights, an open technical book beside it, dramatic side lighting, no text, no logos",
+    "l1": "Active Directory",
+    "l2": "無料の解説が公開",
+    "l3": "社内サーバー見直しの前に"
   }
 ]
