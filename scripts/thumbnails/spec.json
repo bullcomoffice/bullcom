@@ -600,5 +600,19 @@
     "l1": "Active Directory",
     "l2": "無料の解説が公開",
     "l3": "社内サーバー見直しの前に"
+  },
+  {
+    "id": "0dzav5g7o0",
+    "img": "A laptop on a desk next to a smartphone showing an incoming call screen, a small bluetooth headset, dramatic side lighting, no text, no logos",
+    "l1": "スマホ連携",
+    "l2": "通話できない",
+    "l3": "修正はKB5143899を手動で"
+  },
+  {
+    "id": "zpb6y-xck3mg",
+    "img": "Close-up of an old desktop PC motherboard with a BIOS chip and a coin battery, glowing circuit traces, dramatic side lighting, no text, no logos",
+    "l1": "レガシーBIOS",
+    "l2": "次のWin11で終了",
+    "l3": "今のPCは1分で確認"
   }
 ]
