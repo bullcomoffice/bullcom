@@ -79,7 +79,8 @@ async function verify(id, expectedUrl) {
 }
 
 (async () => {
-  let items = JSON.parse(fs.readFileSync(SPEC, 'utf8'));
+  let items = JSON.parse(fs.readFileSync(SPEC, 'utf8'))
+    .concat(JSON.parse(fs.readFileSync(path.join(__dirname, 'spec-2027.json'), 'utf8')));
   const only = process.argv.slice(2);
   if (only.length) items = items.filter((it) => only.includes(it.id));
 
