@@ -14,8 +14,14 @@ type Props = {
 };
 
 export async function generateStaticParams() {
-  const { contents } = await getBlogs(100);
-  return contents.map((blog) => ({ slug: blog.id }));
+  // microCMS の limit 上限は100。101本目より古い記事が生成されず404になっていた（2026-12）ので、全件をページングで取る
+  const ids: string[] = [];
+  for (let offset = 0; ; offset += 100) {
+    const { contents, totalCount } = await getBlogs(100, offset);
+    ids.push(...contents.map((blog) => blog.id));
+    if (ids.length >= totalCount || contents.length === 0) break;
+  }
+  return ids.map((id) => ({ slug: id }));
 }
 
 export async function generateMetadata({ params }: Props): Promise<Metadata> {
