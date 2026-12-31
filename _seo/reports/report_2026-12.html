@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<title>bullcom.jp SEO/GEO 月次レポート 2026年12月</title>
+<style>
+  @page { size: A4 portrait; margin: 14mm 14mm 16mm; }
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  body {
+    font-family: "Yu Gothic", "Meiryo", "Hiragino Kaku Gothic ProN", sans-serif;
+    color: #1a2332; font-size: 10pt; line-height: 1.75; -webkit-print-color-adjust: exact; print-color-adjust: exact;
+  }
+  .page-break { page-break-before: always; }
+  h1 { font-size: 20pt; color: #fff; line-height: 1.35; }
+  h2 { break-after: avoid;
+    font-size: 12.5pt; color: #1e3a6f; margin: 9mm 0 3.5mm;
+    padding-left: 3mm; border-left: 4px solid #2c5fb8;
+  }
+  h2:first-of-type { margin-top: 6mm; }
+  h3 { font-size: 10.5pt; color: #1e3a6f; margin: 5mm 0 2mm; }
+  p { margin-bottom: 2.5mm; }
+
+  /* ヘッダー */
+  .hero {
+    background: linear-gradient(135deg, #1e3a6f 0%, #2c5fb8 60%, #4a7fd6 100%);
+    color: #fff; padding: 9mm 10mm; border-radius: 3mm; margin-bottom: 7mm;
+  }
+  .hero .eyebrow {
+    font-size: 8pt; letter-spacing: .18em; opacity: .8; margin-bottom: 2mm; font-weight: 700;
+  }
+  .hero .meta { font-size: 8.5pt; opacity: .85; margin-top: 3mm; }
+
+  /* KPIカード */
+  .kpis { display: flex; gap: 3mm; margin-bottom: 6mm; }
+  .kpi {
+    flex: 1; background: #f5f8fc; border: 1px solid #dde6f1; border-radius: 2.5mm;
+    padding: 4mm 3mm; text-align: center;
+  }
+  .kpi .label { font-size: 7.5pt; color: #768193; margin-bottom: 1.5mm; }
+  .kpi .value { font-size: 16pt; font-weight: 800; color: #1e3a6f; line-height: 1.1; }
+  .kpi .delta { font-size: 8.5pt; font-weight: 700; color: #1a8a58; margin-top: 1mm; }
+
+  table { break-inside: avoid; width: 100%; border-collapse: collapse; margin: 2.5mm 0 4mm; font-size: 9pt; }
+  th {
+    background: #1e3a6f; color: #fff; text-align: left; padding: 2mm 2.5mm; font-weight: 600; font-size: 8.5pt;
+  }
+  td { border-bottom: 1px solid #e3eaf3; padding: 2mm 2.5mm; vertical-align: top; }
+  tr:nth-child(even) td { background: #fafcfe; }
+  .num { text-align: right; font-variant-numeric: tabular-nums; }
+  .up { color: #1a8a58; font-weight: 700; }
+  .down { color: #c0392b; font-weight: 700; }
+  .zero { color: #768193; }
+  strong.hl { color: #1e3a6f; }
+
+  /* 注目ボックス */
+  .callout {
+    border-radius: 2.5mm; padding: 4.5mm 5mm; margin: 4mm 0;
+    border-left: 4px solid #e05252; background: #fff5f5;
+  }
+  .callout.info { border-left-color: #2c5fb8; background: #f0f5ff; }
+  .callout.good { border-left-color: #2db87a; background: #f0fff8; }
+  .callout .t { font-weight: 700; margin-bottom: 2mm; color: #1a2332; font-size: 10pt; }
+  .quote {
+    background: #fff; border: 1px solid #f0c9c9; border-radius: 2mm;
+    padding: 3mm 4mm; margin: 3mm 0 2mm; font-size: 9pt;
+  }
+
+  ol, ul { margin: 0 0 3mm 5mm; }
+  li { margin-bottom: 1.5mm; }
+
+  .footer {
+    margin-top: 8mm; padding-top: 3mm; border-top: 1px solid #dde6f1;
+    font-size: 7.5pt; color: #768193; display: flex; justify-content: space-between;
+  }
+  .badge {
+    display: inline-block; font-size: 7.5pt; font-weight: 700; padding: .5mm 2mm;
+    border-radius: 1.5mm; margin-left: 1.5mm;
+  }
+  .badge.new { background: #2db87a; color: #fff; }
+  .badge.warn { background: #e05252; color: #fff; }
+</style>
+</head>
+<body>
+<body>
+
+<div class="hero">
+  <div class="eyebrow">MONTHLY SEO / GEO REPORT</div>
+  <h1>bullcom.jp 月次レポート<br>2026年12月</h1>
+  <div class="meta">
+    対象期間: 2026年12月1日〜12月30日（週次第20〜23回をまとめて記録）／作成: 2026年12月31日<br>
+    パソコン修理・設定 BULLCOM（ブルコム）｜神戸市西区・明石市
+  </div>
+</div>
+
+<div class="callout info" style="margin-top:0">
+  <div class="t">データの確定範囲（未確定の日）</div>
+  <p style="margin:0">検索データ（GSC）は 12/1〜12/30 の30日で集計し、取り直した11月（30日）と比べた。<strong>12/27〜12/30 は途中の可能性がある</strong>（12/30 は 37クリックで、まだ増える見込み）ため、週の比較は 12/20〜12/26 までの完全な7日で行った。12/31 のデータはまだ無い。GBP は直近数日の反映が遅れる。GA4 は 12/30 まで。<br><strong>12/6・12/13・12/20 の週報は実施していなかった</strong>ため、4週分をこの月報にまとめた（GEO は 12/31 の1回のみ）。</p>
+</div>
+
+<div class="kpis">
+  <div class="kpi"><div class="label">クリック（12月）</div><div class="value">4,903</div><div class="delta" style="color:#c0392b">▼ -15%（11月 5,745）</div></div>
+  <div class="kpi"><div class="label">表示回数（12月）</div><div class="value">25.4万</div><div class="delta" style="color:#c0392b">▼ -3%（11月 26.1万）</div></div>
+  <div class="kpi"><div class="label">平均掲載順位</div><div class="value">6.8</div><div class="delta" style="color:#c0392b">▼ 0.3悪化（11月 6.5）</div></div>
+  <div class="kpi"><div class="label">サイトからの問い合わせの入口</div><div class="value">電話16</div><div class="delta">LINE 12・フォーム送信5</div></div>
+</div>
+
+<h2>1. 12月の総括</h2>
+<div class="callout">
+  <div class="t">🔴 いちばん大きな問題（12/31 に修正済み）</div>
+  <p style="margin:0">公開記事が100本を超えた 12/1〜2 ごろから、<strong>5〜6月に公開した古い記事37本が「ページが見つかりません（404）」になっていた</strong>。記事のページを作る処理が新しい順の100本しか作っていなかったため。11月にサイト1位だった<strong>プリンター記事は 1,529 → 71クリック</strong>。12月の減少（-842）はほぼこれで説明がつく。<br>
+  <strong>12/31 に修正してデプロイし、37本すべて開けることを確認した。</strong>Google への再登録は管理セッションへ依頼済み。同じことが起きたら外形チェックで分かるよう、「ブログ記事がすべて開けるか」を項目に足した。</p>
+</div>
+<div class="callout good">
+  <div class="t">✅ 前進</div>
+  <ul style="margin-bottom:0">
+    <li><strong>記事の途中の電話ボタン（A-37）が効いた</strong>: 12月の電話タップ16件のうち <strong>5件・3人</strong>が記事の途中のボタンで、場所別で最多</li>
+    <li>/boot-repair のねらいの検索「デバイスで問題が発生したため修復できませんでした」が <strong>52→97クリック・8.4→7.3位</strong>（タイトルにエラー文言を入れた A-40）</li>
+    <li>書き直した「26H2 はいつから」の記事の CTR が <strong>0.6%→2.2%</strong></li>
+    <li>インデックス登録済み <strong>118→133ページ</strong>。AI回答（Perplexity）の「出張修理」「明石」は引き続き掲載</li>
+  </ul>
+</div>
+<div class="callout">
+  <div class="t">🔴 課題</div>
+  <ul style="margin-bottom:0">
+    <li><strong>12月後半に検索流入が下がった</strong>: 1日 241→108クリック。/boot-repair（7日 298→42）と右クリックメニューの記事（339→64）。年末と、更新の話題の落ち着き</li>
+    <li>LINE のタップが <strong>30→12件</strong>に減った</li>
+    <li><strong>クチコミ0（24週連続）</strong>。AI回答の「神戸 おすすめ」は今回、情報源にも出なかった</li>
+  </ul>
+</div>
+
+<h2>2. 週次推移（GSC）</h2>
+<table>
+  <tr><th>週</th><th>対象期間</th><th class="num">クリック</th><th class="num">表示</th><th class="num">CTR</th><th class="num">順位</th><th class="num">1日あたり</th><th style="width:24%">1日あたりクリック</th></tr>
+  <tr><td>第19回</td><td>11/22〜11/28</td><td class="num">1,319</td><td class="num">65,040</td><td class="num">2.0%</td><td class="num">6.6</td><td class="num">188</td><td><div style="background:#9fb8e0;height:3mm;width:78%"></div></td></tr>
+  <tr><td>第20回</td><td>11/29〜12/5</td><td class="num"><strong>1,688</strong></td><td class="num"><strong>77,223</strong></td><td class="num">2.2%</td><td class="num">6.7</td><td class="num"><strong>241</strong></td><td><div style="background:#2c5fb8;height:3mm;width:100%"></div></td></tr>
+  <tr><td>第21回</td><td>12/6〜12/12</td><td class="num">1,636</td><td class="num">75,558</td><td class="num">2.2%</td><td class="num">6.7</td><td class="num">234</td><td><div style="background:#2c5fb8;height:3mm;width:97%"></div></td></tr>
+  <tr><td>第22回</td><td>12/13〜12/19</td><td class="num">1,036</td><td class="num">57,004</td><td class="num">1.8%</td><td class="num">6.9</td><td class="num">148</td><td><div style="background:#4a7fd6;height:3mm;width:61%"></div></td></tr>
+  <tr><td>第23回</td><td>12/20〜12/26</td><td class="num">753</td><td class="num">48,105</td><td class="num">1.6%</td><td class="num">6.8</td><td class="num">108</td><td><div style="background:#4a7fd6;height:3mm;width:45%"></div></td></tr>
+  <tr><td class="zero">未確定</td><td class="zero">12/27〜12/30</td><td class="num zero">315</td><td class="num zero">18,991</td><td class="num zero">1.7%</td><td class="num zero">7.0</td><td class="num zero">79</td><td><div style="background:#d5deea;height:3mm;width:33%"></div></td></tr>
+</table>
+<p>1日の最多は 12/13 の 297クリック。12/14 から下がり続けた。<strong>12月合計: 4,903クリック／253,875表示／CTR 1.9%／6.8位</strong>（11月: 5,745／260,696／2.2%／6.5）。</p>
+
+<h3>月間上位のページ（12月）</h3>
+<table>
+  <tr><th>ページ</th><th class="num">クリック</th><th class="num">表示</th><th class="num">CTR</th><th class="num">順位</th></tr>
+  <tr><td>Windows 11の右クリックメニュー（11/28）</td><td class="num"><strong>784</strong></td><td class="num">14,181</td><td class="num">5.5%</td><td class="num">4.8</td></tr>
+  <tr><td>/boot-repair（自動修復ループの修理）</td><td class="num"><strong>601</strong></td><td class="num">13,685</td><td class="num">4.4%</td><td class="num">7.0</td></tr>
+  <tr><td>Officeが消えた</td><td class="num">390</td><td class="num">9,420</td><td class="num">4.1%</td><td class="num">5.5</td></tr>
+  <tr><td>Windows 11「26H2」が自動で届き始めた（11/30）</td><td class="num">269</td><td class="num">10,497</td><td class="num">2.6%</td><td class="num">5.8</td></tr>
+  <tr><td>パソコンが勝手に再起動する</td><td class="num">262</td><td class="num">8,665</td><td class="num">3.0%</td><td class="num">4.0</td></tr>
+  <tr><td>Windows 11 27H2</td><td class="num">256</td><td class="num">6,405</td><td class="num">4.0%</td><td class="num">3.2</td></tr>
+  <tr><td>プリンターが突然印刷できなくなった<span class="badge warn">404</span><br><span class="zero" style="font-size:8pt">11月 1,529。12/4 以降ほぼ0</span></td><td class="num down">71</td><td class="num">3,416</td><td class="num">2.1%</td><td class="num">3.5</td></tr>
+</table>
+
+
+<h2>3. 答え合わせ（第20〜23回）</h2>
+<table>
+  <tr><th style="width:30%">対策</th><th>結果</th><th style="width:17%">判定</th></tr>
+  <tr><td><strong>A-43</strong> 古い記事37本の 404</td><td>原因は記事ページの作成が100本までだったこと。12/31 に修正・デプロイし、37本すべて開けることを確認。再登録を依頼</td><td><span class="up">✅ 修正済み</span><br>回復を見る</td></tr>
+  <tr><td><strong>A-37</strong> 記事の途中の相談ボタン</td><td>電話 <strong>5件・3人</strong>（12月の電話タップの場所で最多）。LINE は0</td><td><span class="up">🔵 電話は効果あり</span></td></tr>
+  <tr><td><strong>A-40</strong> /boot-repair のタイトルにエラー文言</td><td>12月 601クリック（11月702）・表示 9,494→<strong>13,685</strong>。エラー文言の検索 52→<strong>97クリック</strong>・8.4→7.3位。週では 298→42 と後半に急減</td><td>⏳ ねらいは伸びた<br>後半は急減</td></tr>
+  <tr><td><strong>A-39</strong> ＜配送先＞のコピーの計測</td><td>12月 2回・1人</td><td>⏳</td></tr>
+  <tr><td>A-41 12月の記事4本</td><td>自動修復ループ 51・年賀状 19クリック。配送修理・フリーズは20未満。公開後にやるはずのリンク2本は未実施（元の記事が404だった）</td><td>⏳</td></tr>
+  <tr><td>A-42 書き直し</td><td>26H2 はいつから: CTR <strong>0.6→2.2%</strong>・7.3→5.4位。強制終了の記事は 404 だったので判定できない</td><td>26H2 <span class="up">✅</span></td></tr>
+  <tr><td>A-20 GEO（神戸）</td><td>評価軸 ×、条件軸 ○</td><td>⏳</td></tr>
+  <tr><td>クチコミ</td><td>0件（24週連続）</td><td>❌</td></tr>
+</table>
+
+<h2>4. 主軸キーワードの順位推移（月平均）</h2>
+<table>
+  <tr><th>クエリ</th><th class="num">10月</th><th class="num">11月</th><th class="num">12月</th><th class="num">12月の表示</th></tr>
+  <tr><td>パソコン修理 明石</td><td class="num">7.7</td><td class="num">7.2</td><td class="num">7.6</td><td class="num">37</td></tr>
+  <tr><td>パソコン修理 明石市</td><td class="num">12.0</td><td class="num">13.2</td><td class="num up">10.0</td><td class="num">36</td></tr>
+  <tr><td>明石 パソコン修理</td><td class="num">9.1</td><td class="num">9.5</td><td class="num zero">—</td><td class="num">0</td></tr>
+  <tr><td>パソコン修理 神戸市</td><td class="num">27.0</td><td class="num">19.9</td><td class="num down">27.8</td><td class="num">10</td></tr>
+  <tr><td>パソコン修理 神戸</td><td class="num">30.0</td><td class="num">12.4</td><td class="num down">20.0</td><td class="num">7</td></tr>
+  <tr><td>パソコン修理 神戸市北区</td><td class="num">11.0</td><td class="num">7.7</td><td class="num down">9.9</td><td class="num">24</td></tr>
+</table>
+<ul>
+  <li>神戸は11月の上昇から戻った。表示が月に10回前後なので振れが大きい</li>
+  <li>年末らしい地域の検索: 「神戸 pc データ消去」15.9位・「パソコン処分 神戸」14.7位</li>
+  <li>台頭した検索: 「デバイスで問題が発生したため修復できませんでした」97クリック・7.3位、「pc 勝手に再起動」2.1位、「windows11 右クリックメニュー」4.7位</li>
+</ul>
+
+<h2>5. コンバージョン（GA4）</h2>
+<table>
+  <tr><th>指標</th><th class="num">11月</th><th class="num">12月</th></tr>
+  <tr><td>ユーザー</td><td class="num">7,091</td><td class="num">6,930</td></tr>
+  <tr><td>電話タップ</td><td class="num">15件・10人</td><td class="num up">16件・13人</td></tr>
+  <tr><td>LINE のタップ</td><td class="num">30件・26人</td><td class="num down">12件・11人</td></tr>
+  <tr><td>フォーム入力開始／送信</td><td class="num">12／4</td><td class="num">15／<strong>5</strong></td></tr>
+  <tr><td>リモートDL</td><td class="num">4</td><td class="num">3</td></tr>
+  <tr><td>Googleマップ 電話タップ／経路検索／表示</td><td class="num">2／46／327</td><td class="num">0／36／275</td></tr>
+</table>
+<p>週別（電話／LINE／フォーム送信）: 第20回 6／3／1、第21回 5／6／0、第22回 1／0／3、第23回 4／3／0。<br>
+押された場所: 電話は<strong>記事の途中 5</strong>・フッター 3・本文 2・トップ 4・記事末尾 1・/boot-repair 1。LINE は本文 4・追従ボタン 3・フッター 2・記事末尾 1・/boot-repair 2。フォーム送信5件の中身は未確認。</p>
+
+
+<h2>6. GEO（Perplexity・12/31 の1回）</h2>
+<table>
+  <tr><th>質問の型</th><th class="num">12/31</th><th class="num">11月</th><th class="num">10月</th></tr>
+  <tr><td><strong>評価軸</strong>・神戸「おすすめは？」</td><td class="num down">×</td><td class="num">2/4</td><td class="num">0/4</td></tr>
+  <tr><td><strong>条件軸</strong>・神戸「出張修理を頼める店は？」</td><td class="num up">○</td><td class="num">4/4</td><td class="num">0/4</td></tr>
+  <tr><td><strong>条件軸</strong>・明石「パソコン修理できる店は？」</td><td class="num up">○</td><td class="num">4/4</td><td class="num">3/3</td></tr>
+</table>
+<p>条件軸は「全9区へ出張・市内一律5,500円・持ち込み診断無料」がそのまま使われている。評価軸は評価つきの店舗が並び、今回は情報源にも出なかった。</p>
+
+<h2>7. インデックス健全性</h2>
+<ul>
+  <li>登録済み <strong>118 → 133</strong>。未登録294: リダイレクト32・<strong>404 20</strong>（7→20。37本の404のうち Google が見つけた分）・代替ページ6・クロール済み未登録236・検出未登録0</li>
+  <li>サイトマップ: 最終読み込み 12/25・成功・145 URL（本番 149 URL）</li>
+  <li>外形チェック 19/19 PASS → 項目を足して <strong>20/20 PASS</strong>（ブログ記事137本がすべて開ける）</li>
+</ul>
+
+<h2>8. 問題点（優先順）</h2>
+<ol>
+  <li><strong>古い記事37本が12月のほぼ1か月 404 だった</strong>（12/31 修正済み）。Google の評価が戻るまで数週かかる見込み。プリンター記事（11月 週300クリック前後・4.5位）が戻るかを見る</li>
+  <li><strong>12月後半の下降</strong>: /boot-repair（7日 298→42）と右クリックメニューの記事（339→64）。年末と話題の落ち着きが主な理由とみるが、1月に戻らなければ手を打つ</li>
+  <li><strong>クチコミ0（24週連続）</strong>。AI回答の「おすすめ」と地図の一覧は評価つきの店舗が並ぶ</li>
+</ol>
+
+<h2>9. 次の提案（ユーザー判断待ち）</h2>
+<table>
+  <tr><th style="width:14%">項目</th><th>内容</th><th style="width:22%">必要なこと</th></tr>
+  <tr><td>リンク2本</td><td>プリンター記事 → 年賀状の記事、強制終了の記事 → フリーズの記事（12/1 からの宿題。元の記事が404で止まっていた）</td><td>記事の更新（承認）</td></tr>
+  <tr><td>書き直し</td><td>「パソコンの起動時間が遅くなった」（6,817表示・CTR 1.2%・8.1位）。SSD 換装の修理につながる</td><td>記事の更新（承認）</td></tr>
+  <tr><td>確認</td><td>12月のフォーム送信5件の中身と、配送修理の相談の数</td><td>ユーザーのメール確認</td></tr>
+  <tr><td>クチコミ</td><td>直ったお客様に依頼（QR・依頼文は用意済み）</td><td>ユーザーの作業</td></tr>
+</table>
+
+<h2>10. 1月の方針</h2>
+<ul>
+  <li>記事は <strong>1/6〜3/15 の28本を予約済み</strong>（月・水・金 9:00、X も予約済み）。新しく書く記事は無い</li>
+  <li>404 だった37本の回復を 1/10 の週報から追う</li>
+  <li>データ復旧のページができたら、3/1 の記事からリンク。1/15・2/12 のニュース枠は Windows Update の情報が出てから</li>
+</ul>
+
+<div class="footer">
+  <span>bullcom.jp SEO/GEO 月次レポート 2026年12月</span>
+  <span>記録: _seo/monthly-review.md／weekly-log.md（第20〜23回）／action-log.md（A-43）</span>
+</div>
+
+</body>
+</html>
