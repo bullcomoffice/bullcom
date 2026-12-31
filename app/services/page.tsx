@@ -18,7 +18,7 @@ const SectionHeader = ({ num, color, title, lead }: { num: string, color: string
 );
 
 const PackCard = ({ title, price, items, accent }: { title: string, price: string, items: string[], accent: string }) => (
-  <div style={{ background: "#fff", border: `1.5px solid ${accent}33`, borderRadius: 0, padding: "28px 24px", position: "relative", overflow: "hidden", boxShadow: "0 4px 16px rgba(28,60,120,0.06)", transition: "transform 0.18s, box-shadow 0.18s" }}>
+  <div className="tile3d" style={{ ["--tile" as string]: accent, border: `1.5px solid ${accent}33`, borderRadius: 0, padding: "28px 24px", position: "relative", overflow: "hidden" }}>
     <div style={{ position: "absolute", top: 0, left: 0, right: 0, height: "4px", background: accent }} />
     <h4 style={{ fontSize: "17px", marginBottom: "6px", color: "var(--color-text)" }}>{title}</h4>
     <div style={{ fontFamily: "var(--font-en)", fontSize: "28px", fontWeight: 800, color: accent, marginBottom: "16px", letterSpacing: "-0.02em" }}>
@@ -106,11 +106,11 @@ export default function ServicesPage() {
               {/* 01 出張・リモート */}
               <div style={{ background: "#fff", borderRadius: 0, padding: "40px", marginBottom: "24px", border: "1px solid var(--color-border)", boxShadow: "0 2px 8px rgba(28,60,120,0.04)" }}>
                 <SectionHeader num="01" color="#3a73d1" title="出張・リモートサポート" lead="「よくわからないから不安…」という方も、ていねいに説明しながら対応します。" />
-                <div style={{ display: "grid", gridTemplateColumns: "1fr 1fr", gap: "16px" }} className="pack-grid">
+                <div style={{ display: "grid", gridTemplateColumns: "1fr 1fr", gap: "26px" }} className="pack-grid">
                   <PackCard title="出張診断料" price="¥5,500" items={["ご自宅・オフィスへお伺い", "症状の確認・診断", "※持ち込み診断は無料"]} accent="#3a73d1" />
                   <PackCard title="リモートサポート" price="¥11,000 / 年" items={["1台あたり・月3回まで", "年間契約プラン", "遠隔で操作サポート"]} accent="#6366f1" />
                 </div>
-                <p style={{ marginTop: "16px", marginBottom: 0, fontSize: "14px" }}>
+                <p style={{ marginTop: "28px", marginBottom: 0, fontSize: "14px" }}>
                   当社でパソコンをご購入の方は<strong>無償</strong>でご利用いただけます。
                   <Link href="/remote" style={{ color: "var(--color-primary-dark)", fontWeight: 700, marginLeft: "6px" }}>
                     リモートサポートの接続手順 →
@@ -121,7 +121,7 @@ export default function ServicesPage() {
               {/* 02 新規設定 */}
               <div style={{ background: "var(--color-bg-soft)", borderRadius: 0, padding: "40px", marginBottom: "24px", border: "1px solid var(--color-border)" }}>
                 <SectionHeader num="02" color="#2db87a" title="新規パソコン設定" lead="買ったばかりのパソコンを、すぐに使える状態にセットアップします。" />
-                <div style={{ display: "grid", gridTemplateColumns: "1fr 1fr", gap: "16px" }} className="pack-grid">
+                <div style={{ display: "grid", gridTemplateColumns: "1fr 1fr", gap: "26px" }} className="pack-grid">
                   <PackCard title="新規パソコン設定A" price="¥11,000" items={["開梱・設置・初期設定", "プリンター・ネット接続", "メール設定"]} accent="#2db87a" />
                   <PackCard title="新規パソコン設定B" price="¥16,500" items={["Aプランの全内容", "+ データ移行", "旧PCからの引き継ぎ対応"]} accent="#0d9488" />
                 </div>
@@ -130,7 +130,7 @@ export default function ServicesPage() {
               {/* 03 リカバリー */}
               <div style={{ background: "#fff", borderRadius: 0, padding: "40px", marginBottom: "24px", border: "1px solid var(--color-border)", boxShadow: "0 2px 8px rgba(28,60,120,0.04)" }}>
                 <SectionHeader num="03" color="#f5820a" title="リカバリーパック" lead="調子が悪くなったパソコンを購入時の状態に戻し、快適に使えるようにします。" />
-                <div style={{ display: "grid", gridTemplateColumns: "1fr 1fr", gap: "16px" }} className="pack-grid">
+                <div style={{ display: "grid", gridTemplateColumns: "1fr 1fr", gap: "26px" }} className="pack-grid">
                   <PackCard title="リカバリーパックA" price="¥16,500" items={["初期化・初期設定", "Office設定", "フルアップデート"]} accent="#f5820a" />
                   <PackCard title="リカバリーパックB" price="¥22,000" items={["Aプランの全内容", "+ データバックアップ", "復元まで対応"]} accent="#d97706" />
                 </div>
@@ -186,7 +186,7 @@ export default function ServicesPage() {
                       ],
                     },
                   ].map((cat) => (
-                    <div key={cat.label} style={{ background: "#fff", borderRadius: 0, overflow: "hidden", border: "1px solid var(--color-border)" }}>
+                    <div key={cat.label} className="tile3d tile3d--sm" style={{ ["--tile" as string]: cat.color, borderRadius: 0, overflow: "hidden", border: "1px solid var(--color-border)" }}>
                       {/* カテゴリヘッダー */}
                       <div style={{ display: "flex", alignItems: "center", gap: "10px", padding: "14px 20px", background: `${cat.color}12`, borderBottom: `2px solid ${cat.color}33` }}>
                         <span style={{ width: "28px", height: "28px", background: cat.color, borderRadius: 0, display: "flex", alignItems: "center", justifyContent: "center", color: "#fff", flexShrink: 0 }}>{cat.icon}</span>
@@ -204,7 +204,7 @@ export default function ServicesPage() {
                     </div>
                   ))}
                 </div>
-                <p style={{ fontSize: "13px", color: "var(--color-text-muted)", marginTop: "16px" }}>※すべて税込価格です。作業内容によって変動する場合は事前にご案内します。</p>
+                <p style={{ fontSize: "13px", color: "var(--color-text-muted)", marginTop: "28px" }}>※すべて税込価格です。作業内容によって変動する場合は事前にご案内します。</p>
               </div>
             </div>
           )}
@@ -227,7 +227,7 @@ export default function ServicesPage() {
               {/* 01 ネットワーク */}
               <div style={{ background: "#fff", borderRadius: 0, padding: "40px", marginBottom: "24px", border: "1px solid var(--color-border)", boxShadow: "0 2px 8px rgba(28,60,120,0.04)" }}>
                 <SectionHeader num="01" color="#00b4d8" title="法人向けネットワーク" lead="社内のネットワーク環境を整え、業務がスムーズに進む状態をつくります。" />
-                <div style={{ display: "grid", gridTemplateColumns: "repeat(2, 1fr)", gap: "16px", marginBottom: "16px" }} className="pack-grid">
+                <div style={{ display: "grid", gridTemplateColumns: "repeat(2, 1fr)", gap: "26px", marginBottom: "30px" }} className="pack-grid">
                   <PackCard title="法人ルーター設定" price="¥33,000" items={["法人向けルーター設置", "設定・最適化", "セキュリティ設定含む"]} accent="#00b4d8" />
                   <PackCard title="NAS設定" price="¥22,000" items={["ネットワーク共有ストレージ", "設置・設定・接続確認", "アクセス権限設定"]} accent="#0077a8" />
                 </div>
@@ -242,12 +242,12 @@ export default function ServicesPage() {
               {/* 02 クラウド・セキュリティ */}
               <div style={{ background: "var(--color-bg-soft)", borderRadius: 0, padding: "40px", border: "1px solid var(--color-border)" }}>
                 <SectionHeader num="02" color="#6366f1" title="クラウド・メール・セキュリティ" lead="業務に必要なクラウド・メール・セキュリティ環境の整備をサポートします。" />
-                <div style={{ display: "grid", gridTemplateColumns: "repeat(3, 1fr)", gap: "16px" }} className="pack-grid-3">
+                <div style={{ display: "grid", gridTemplateColumns: "repeat(3, 1fr)", gap: "26px" }} className="pack-grid-3">
                   <PackCard title="クラウドサービス設定" price="¥22,000" items={["OneDrive / Google Drive", "Dropbox のいずれか1サービス", "初期設定・同期確認"]} accent="#6366f1" />
                   <PackCard title="ドメインメール設定" price="¥5,500" items={["独自ドメインのメール設定", "1アカウント対応", "メールソフト接続確認"]} accent="#8b5cf6" />
                   <PackCard title="PCセキュリティ診断" price="¥5,500" items={["PC1台のセキュリティ確認", "診断レポート作成", "対策のご提案"]} accent="#ec4899" />
                 </div>
-                <p style={{ fontSize: "13px", color: "var(--color-text-muted)", marginTop: "16px" }}>※すべて税込価格です。台数・環境によって別途ご相談となる場合があります。</p>
+                <p style={{ fontSize: "13px", color: "var(--color-text-muted)", marginTop: "28px" }}>※すべて税込価格です。台数・環境によって別途ご相談となる場合があります。</p>
               </div>
             </div>
           )}

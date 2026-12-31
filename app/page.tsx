@@ -251,7 +251,7 @@ export default async function HomePage() {
             </p>
           </div>
 
-          <div style={{ display: "grid", gridTemplateColumns: "repeat(3, 1fr)", gap: "20px", maxWidth: "1100px", margin: "0 auto" }} className="concept-grid">
+          <div style={{ display: "grid", gridTemplateColumns: "repeat(3, 1fr)", gap: "30px", maxWidth: "1100px", margin: "0 auto" }} className="concept-grid">
             {[
               {
                 num: "01", key: "DIAGNOSIS",
@@ -272,15 +272,14 @@ export default async function HomePage() {
                 icon: <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.2"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>,
               },
             ].map((card) => (
-              <div key={card.num} style={{
-                padding: "36px 28px 32px", background: "#fff",
+              <div key={card.num} className="tile3d" style={{
+                padding: "36px 28px 32px",
                 border: "1px solid var(--color-border)", borderRadius: 0,
                 position: "relative", overflow: "hidden",
-                transition: "transform 0.2s, box-shadow 0.2s",
               }}>
                 <div style={{ position: "absolute", top: 0, left: 0, right: 0, height: "4px", background: "linear-gradient(90deg, var(--color-primary-light), var(--color-primary))" }} />
-                <span style={{ position: "absolute", top: "24px", right: "28px", fontFamily: "var(--font-en)", fontSize: "56px", fontWeight: 900, color: "rgba(226,71,122,0.18)", lineHeight: 1, letterSpacing: "-0.04em" }}>{card.num}</span>
-                <div style={{ width: "64px", height: "64px", background: "linear-gradient(135deg, var(--color-primary), var(--color-primary-dark))", borderRadius: 0, display: "flex", alignItems: "center", justifyContent: "center", color: "#fff", marginBottom: "24px", boxShadow: "0 8px 20px rgba(44,95,184,0.3)" }}>
+                <span style={{ position: "absolute", top: "24px", right: "28px", fontFamily: "var(--font-en)", fontSize: "56px", fontWeight: 900, color: "#f8cbd9", textShadow: "1px 1px 0 #eeb0c4, 2px 2px 0 #eeb0c4, 3px 3px 0 #e79ab2, 4px 5px 8px rgba(179,33,78,0.18)", lineHeight: 1, letterSpacing: "-0.04em" }}>{card.num}</span>
+                <div className="icon3d" style={{ width: "64px", height: "64px", background: "linear-gradient(135deg, var(--color-primary), var(--color-primary-dark))", borderRadius: 0, display: "flex", alignItems: "center", justifyContent: "center", color: "#fff", marginBottom: "24px" }}>
                   {card.icon}
                 </div>
                 <span style={{ display: "inline-block", fontFamily: "var(--font-en)", fontSize: "11px", color: "var(--color-primary)", fontWeight: 700, letterSpacing: "0.15em", marginBottom: "6px" }}>{card.key}</span>
@@ -321,13 +320,12 @@ export default async function HomePage() {
             </div>
             <Link href="/blog" style={{ color: "rgba(255,255,255,0.8)", fontSize: "15px", fontWeight: 600 }}>ブログ一覧を見る →</Link>
           </div>
-          <div style={{ display: "grid", gridTemplateColumns: "repeat(3, 1fr)", gap: "24px" }} className="blog-grid">
+          <div style={{ display: "grid", gridTemplateColumns: "repeat(3, 1fr)", gap: "32px" }} className="blog-grid">
             {latestPosts.map((post) => (
-              <Link key={post.id} href={`/blog/${post.id}`} style={{
+              <Link key={post.id} href={`/blog/${post.id}`} className="tile3d tile3d--dark" style={{
                 background: "rgba(255,255,255,0.18)", backdropFilter: "blur(8px)",
                 borderRadius: 0,
                 overflow: "hidden", border: "1px solid rgba(255,255,255,0.3)",
-                transition: "transform 0.18s, box-shadow 0.18s, background 0.18s",
                 display: "flex", flexDirection: "column", textDecoration: "none",
               }}>
                 {/* アイキャッチ */}
@@ -360,7 +358,7 @@ export default async function HomePage() {
             <h2>主なサービスと料金の目安</h2>
             <p className="section-head__lead">よくご依頼いただく代表的なメニューをご紹介します。すべて税込価格です。</p>
           </div>
-          <div style={{ display: "grid", gridTemplateColumns: "repeat(4, 1fr)", gap: "20px" }} className="service-grid">
+          <div style={{ display: "grid", gridTemplateColumns: "repeat(4, 1fr)", gap: "30px" }} className="service-grid">
             {[
               { color: ["#3a73d1","#1e4a99"], shadow: "rgba(44,95,184,0.28)",  border: "#3a73d1", icon: <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2"><rect x="2" y="3" width="20" height="14"/><line x1="8" y1="21" x2="16" y2="21"/><line x1="12" y1="17" x2="12" y2="21"/></svg>, title: "新規パソコン設定", desc: "開梱・設置・初期設定・周辺機器接続まで", price: "¥11,000〜" },
               { color: ["#e84a5f","#b32244"], shadow: "rgba(232,74,95,0.28)",   border: "#e84a5f", icon: <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2"><path d="M12 2 4 5v6c0 5 3.5 9.5 8 11 4.5-1.5 8-6 8-11V5z"/></svg>, title: "ウイルス診断・駆除", desc: "感染の有無を確認し、安全に駆除します", price: "¥8,800" },
@@ -371,15 +369,13 @@ export default async function HomePage() {
               { color: ["#6366f1","#4338ca"], shadow: "rgba(99,102,241,0.28)",  border: "#6366f1", icon: <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2"><polyline points="6 9 6 2 18 2 18 9"/><path d="M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2"/><rect x="6" y="14" width="12" height="8"/></svg>, title: "プリンター設定", desc: "プリンター接続・初期設定", price: "¥3,300" },
               { color: ["#ec4899","#be185d"], shadow: "rgba(236,72,153,0.28)",  border: "#ec4899", icon: <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2"><rect x="3" y="3" width="18" height="18"/><path d="M9 9h6v6H9z"/></svg>, title: "リモートサポート", desc: "遠隔で年間契約サポート（月3回）", price: "¥11,000 / 年" },
             ].map((svc) => (
-              <div key={svc.title} style={{
-                background: "linear-gradient(180deg, #ffffff 0%, #f9fafb 100%)",
+              <div key={svc.title} className="tile3d" style={{ ["--tile" as string]: svc.color[0],
                 border: `1px solid ${svc.border}22`, borderRadius: 0,
-                padding: "28px 22px 24px", transition: "transform 0.18s, box-shadow 0.18s, border-color 0.18s",
+                padding: "28px 22px 24px",
                 position: "relative", overflow: "hidden",
-                boxShadow: "0 2px 6px rgba(0,0,0,0.04)",
               }}>
                 <div style={{ position: "absolute", top: 0, left: 0, right: 0, height: "4px", background: `linear-gradient(90deg, ${svc.color[0]}, ${svc.color[1]})` }} />
-                <div style={{ width: "52px", height: "52px", background: `linear-gradient(135deg, ${svc.color[0]}, ${svc.color[1]})`, borderRadius: 0, display: "flex", alignItems: "center", justifyContent: "center", color: "#fff", marginBottom: "18px", boxShadow: `0 6px 14px ${svc.shadow}` }}>
+                <div className="icon3d" style={{ ["--icon" as string]: svc.color[1], width: "52px", height: "52px", background: `linear-gradient(135deg, ${svc.color[0]}, ${svc.color[1]})`, borderRadius: 0, display: "flex", alignItems: "center", justifyContent: "center", color: "#fff", marginBottom: "18px" }}>
                   {svc.icon}
                 </div>
                 <h3 style={{ fontSize: "17px", marginBottom: "8px", lineHeight: 1.45 }}>{svc.title}</h3>
@@ -480,7 +476,7 @@ export default async function HomePage() {
           </div>
 
           {/* ステップフロー */}
-          <div style={{ display: "grid", gridTemplateColumns: "repeat(4, 1fr)", gap: "0", alignItems: "stretch" }} className="flow-grid">
+          <div style={{ display: "grid", gridTemplateColumns: "repeat(4, 1fr)", gap: "28px 10px", marginBottom: "16px", alignItems: "stretch" }} className="flow-grid">
             {[
               { color: ["#3a73d1","#1e4a99"], num: "01", title: "お申し込み", desc: "LINEまたはお問い合わせフォームから症状をご連絡ください。", icon: <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg> },
               { color: ["#f5820a","#c96200"], num: "02", title: "パソコンを送付", desc: "梱包後、元払いでお送りください。着払いは不可です。", icon: <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2"><path d="m7.5 4.27 9 5.15"/><path d="M21 8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"/><path d="m3.3 7 8.7 5 8.7-5"/><path d="M12 22V12"/></svg> },
@@ -489,20 +485,19 @@ export default async function HomePage() {
             ].map((step, i) => (
               <div key={step.title} style={{ position: "relative", display: "flex", alignItems: "stretch" }}>
                 {/* カード */}
-                <div style={{
-                  flex: 1, background: "#fff",
+                <div className="tile3d" style={{ ["--tile" as string]: step.color[0],
+                  flex: 1,
                   border: "1px solid var(--color-border)", borderRadius: 0,
                   padding: "36px 24px 28px", margin: "0 8px",
                   borderTop: `4px solid ${step.color[0]}`,
-                  boxShadow: "0 2px 12px rgba(28,60,120,0.06)",
                 }}>
                   {/* ステップ番号 */}
-                  <div style={{
+                  <div className="icon3d" style={{ ["--icon" as string]: step.color[1],
                     display: "inline-flex", alignItems: "center", justifyContent: "center",
                     width: "56px", height: "56px",
                     background: `linear-gradient(135deg, ${step.color[0]}, ${step.color[1]})`,
                     borderRadius: 0, marginBottom: "20px",
-                    color: "#fff", boxShadow: `0 6px 16px ${step.color[0]}44`,
+                    color: "#fff",
                   }}>
                     {step.icon}
                   </div>
@@ -515,8 +510,8 @@ export default async function HomePage() {
                 </div>
                 {/* 矢印（最後以外） */}
                 {i < 3 && (
-                  <div style={{
-                    position: "absolute", right: "-12px", top: "50%",
+                  <div className="flow-arrow" style={{
+                    position: "absolute", right: "-19px", top: "50%",
                     transform: "translateY(-50%)",
                     width: "24px", height: "24px",
                     background: "#fff", border: "1px solid var(--color-border)",
@@ -553,7 +548,7 @@ export default async function HomePage() {
             </Link>
           </div>
         </div>
-        <style>{`@media (max-width: 760px) { .flow-grid { grid-template-columns: 1fr 1fr !important; } .ship-banner { grid-template-columns: 1fr !important; text-align: center; justify-items: center; } .ship-banner a { width: 100%; text-align: center; box-sizing: border-box; } }`}</style>
+        <style>{`@media (max-width: 760px) { .flow-grid { grid-template-columns: 1fr 1fr !important; } .flow-grid > div:nth-child(even) .flow-arrow { display: none !important; } .ship-banner { grid-template-columns: 1fr !important; text-align: center; justify-items: center; } .ship-banner a { width: 100%; text-align: center; box-sizing: border-box; } }`}</style>
       </section>
 
       {/* ===== LINE BANNER ===== */}

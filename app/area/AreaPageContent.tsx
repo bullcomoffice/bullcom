@@ -125,9 +125,9 @@ export default function AreaPageContent({ area }: { area: AreaData }) {
             <h2 style={{ fontSize: "clamp(22px, 3vw, 30px)", marginBottom: "12px" }}>{area.districtsHeading}</h2>
             <p style={{ color: "var(--color-text-muted)", fontSize: "15px" }}>{area.districtsLead}</p>
           </div>
-          <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fill, minmax(220px, 1fr))", gap: "12px", maxWidth: "980px", margin: "0 auto" }}>
+          <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fill, minmax(220px, 1fr))", gap: "18px", maxWidth: "980px", margin: "0 auto" }}>
             {area.districts.map((d) => (
-              <div key={d.name} style={{ background: "#fff", border: "1px solid var(--color-border)", borderRadius: 0, padding: "16px 20px", display: "flex", alignItems: "center", gap: "12px", boxShadow: "var(--shadow-sm)" }}>
+              <div key={d.name} className="tile3d tile3d--sm" style={{ border: "1px solid var(--color-border)", borderRadius: 0, padding: "16px 20px", display: "flex", alignItems: "center", gap: "12px" }}>
                 <span style={{ flexShrink: 0, width: "28px", height: "28px", borderRadius: 0, background: "var(--color-bg-tint)", color: "var(--color-primary)", display: "flex", alignItems: "center", justifyContent: "center" }}>
                   <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.5"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
                 </span>
@@ -151,9 +151,9 @@ export default function AreaPageContent({ area }: { area: AreaData }) {
             <h2 style={{ fontSize: "clamp(22px, 3vw, 30px)", marginBottom: "12px" }}>{area.cityName}でよくあるご依頼</h2>
             <p style={{ color: "var(--color-text-muted)", fontSize: "15px" }}>下記以外の症状・ご相談も、まずはお気軽にお問い合わせください。</p>
           </div>
-          <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fill, minmax(300px, 1fr))", gap: "20px" }}>
+          <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fill, minmax(300px, 1fr))", gap: "26px" }}>
             {commonRequests.map((r) => (
-              <div key={r.title} style={{ background: "#fff", border: "1px solid var(--color-border)", borderRadius: 0, padding: "24px", boxShadow: "var(--shadow-sm)" }}>
+              <div key={r.title} className="tile3d" style={{ ["--tile" as string]: r.color, border: "1px solid var(--color-border)", borderRadius: 0, padding: "24px" }}>
                 <div style={{ display: "flex", alignItems: "center", gap: "12px", marginBottom: "12px" }}>
                   <span style={{ flexShrink: 0, width: "40px", height: "40px", borderRadius: 0, background: r.bg, color: r.color, display: "flex", alignItems: "center", justifyContent: "center" }}>{r.icon}</span>
                   <h3 style={{ fontSize: "16px", margin: 0 }}>{r.title}</h3>
@@ -174,9 +174,9 @@ export default function AreaPageContent({ area }: { area: AreaData }) {
           <div className="section-head">
             <h2 style={{ fontSize: "clamp(22px, 3vw, 30px)", marginBottom: "12px" }}>{area.pointsHeading}</h2>
           </div>
-          <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fit, minmax(280px, 1fr))", gap: "20px", maxWidth: "1000px", margin: "0 auto" }}>
+          <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fit, minmax(280px, 1fr))", gap: "26px", maxWidth: "1000px", margin: "0 auto" }}>
             {area.points.map((p, i) => (
-              <div key={p.title} style={{ background: "#fff", border: "1px solid var(--color-border)", borderRadius: 0, padding: "26px 28px", boxShadow: "var(--shadow-sm)" }}>
+              <div key={p.title} className="tile3d" style={{ border: "1px solid var(--color-border)", borderRadius: 0, padding: "26px 28px" }}>
                 <div style={{ fontFamily: "var(--font-en)", fontSize: "13px", fontWeight: 800, color: "var(--color-primary)", marginBottom: "8px" }}>
                   {String(i + 1).padStart(2, "0")}
                 </div>
@@ -284,12 +284,12 @@ export default function AreaPageContent({ area }: { area: AreaData }) {
             <h2 style={{ fontSize: "clamp(22px, 3vw, 30px)", marginBottom: "12px" }}>症状別の対処法を読む</h2>
             <p style={{ color: "var(--color-text-muted)", fontSize: "15px" }}>ご相談の多い症状について、ご自身で確認できる手順をまとめています。</p>
           </div>
-          <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fit, minmax(300px, 1fr))", gap: "14px", maxWidth: "1000px", margin: "0 auto" }}>
+          <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fit, minmax(300px, 1fr))", gap: "26px", maxWidth: "1000px", margin: "0 auto" }}>
             {area.relatedPosts.map((p) => (
-              <Link key={p.slug} href={`/blog/${p.slug}`} style={{
+              <Link key={p.slug} href={`/blog/${p.slug}`} className="tile3d tile3d--sm" style={{
                 display: "flex", alignItems: "center", gap: "12px",
-                background: "#fff", border: "1px solid var(--color-border)", borderRadius: 0,
-                padding: "16px 20px", textDecoration: "none", color: "var(--color-text)", boxShadow: "var(--shadow-sm)",
+                border: "1px solid var(--color-border)", borderRadius: 0,
+                padding: "16px 20px", textDecoration: "none", color: "var(--color-text)",
               }}>
                 <span style={{ flexShrink: 0, color: "var(--color-primary)" }}>
                   <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/></svg>

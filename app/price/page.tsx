@@ -61,13 +61,13 @@ export default function PricePage() {
           {/* ===== 01 基本料金 ===== */}
           <div style={{ background: "#fff", borderRadius: 0, padding: "40px", marginBottom: "24px", border: "1px solid var(--color-border)", boxShadow: "0 2px 8px rgba(28,60,120,0.04)" }}>
             <SectionHeader num="01" color="#3a73d1" title="基本料金" lead="作業の入口となる基本料金です。" />
-            <div style={{ display: "grid", gridTemplateColumns: "repeat(3, 1fr)", gap: "16px" }} className="basic-grid">
+            <div style={{ display: "grid", gridTemplateColumns: "repeat(3, 1fr)", gap: "26px" }} className="basic-grid">
               {[
                 { label: "持ち込み診断", price: "¥0", note: "診断料無料", desc: "店舗にお持ちいただいた場合の診断・見積もり", color: "#f7a811", badge: "FREE" },
                 { label: "出張診断・対応", price: "¥5,500〜", note: "エリアにより変動", desc: "ご自宅・オフィスへお伺いし現地で対応します", color: "#3a73d1", badge: null },
                 { label: "郵送修理", price: "お見積り", note: "送料元払い", desc: "全国対応。お見積り後に作業を実施します", color: "#2db87a", badge: null },
               ].map((item) => (
-                <div key={item.label} style={{ background: "var(--color-bg-soft)", borderRadius: 0, padding: "28px 24px", position: "relative", overflow: "hidden", border: `1.5px solid ${item.color}22` }}>
+                <div key={item.label} className="tile3d" style={{ ["--tile" as string]: item.color, borderRadius: 0, padding: "28px 24px", position: "relative", overflow: "hidden", border: `1.5px solid ${item.color}22` }}>
                   <div style={{ position: "absolute", top: 0, left: 0, right: 0, height: "4px", background: item.color }} />
                   {item.badge && (
                     <span style={{ position: "absolute", top: "16px", right: "16px", background: "linear-gradient(135deg, #ffce47, #f7a811)", color: "#7a4700", fontFamily: "var(--font-en)", fontWeight: 800, fontSize: "11px", padding: "3px 10px", borderRadius: 0 }}>{item.badge}</span>
@@ -112,7 +112,7 @@ export default function PricePage() {
                   items: [["リモートサポート（年間）", "¥11,000 / 年"]],
                 },
               ].map((cat) => (
-                <div key={cat.category} style={{ background: "#fff", borderRadius: 0, overflow: "hidden", border: "1px solid var(--color-border)" }}>
+                <div key={cat.category} className="tile3d tile3d--sm" style={{ ["--tile" as string]: cat.color, borderRadius: 0, overflow: "hidden", border: "1px solid var(--color-border)" }}>
                   <div style={{ display: "flex", alignItems: "center", gap: "10px", padding: "14px 20px", background: `${cat.color}10`, borderBottom: `2px solid ${cat.color}33` }}>
                     <span style={{ width: "28px", height: "28px", background: cat.color, borderRadius: 0, display: "flex", alignItems: "center", justifyContent: "center", color: "#fff", flexShrink: 0 }}>{cat.icon}</span>
                     <span style={{ fontWeight: 700, fontSize: "14px", color: cat.color }}>{cat.category}</span>
@@ -133,13 +133,13 @@ export default function PricePage() {
           {/* ===== 03 出張エリア ===== */}
           <div style={{ background: "#fff", borderRadius: 0, padding: "40px", marginBottom: "24px", border: "1px solid var(--color-border)", boxShadow: "0 2px 8px rgba(28,60,120,0.04)" }}>
             <SectionHeader num="03" color="#f5820a" title="出張エリア・出張料金" lead="兵庫県・大阪府を中心に、京都府の一部まで対応しています。" />
-            <div style={{ display: "grid", gridTemplateColumns: "repeat(3, 1fr)", gap: "16px", marginBottom: "16px" }} className="area-price-grid">
+            <div style={{ display: "grid", gridTemplateColumns: "repeat(3, 1fr)", gap: "26px", marginBottom: "30px" }} className="area-price-grid">
               {[
                 { label: "エリアA", color: "#2db87a", shadow: "rgba(45,184,122,0.25)", price: "¥5,500", desc: "神戸市全域・明石市・芦屋市・尼崎市・西宮市・姫路市・加古川市 ほか" },
                 { label: "エリアB", color: "#3a73d1", shadow: "rgba(58,115,209,0.25)", price: "¥11,000", desc: "相生市・赤穂市・淡路市・大阪市全域・茨木市・高槻市 ほか" },
                 { label: "エリアC", color: "#f5820a", shadow: "rgba(245,130,10,0.25)", price: "¥16,500", desc: "養父市・朝来市・豊岡市・京都府亀岡市" },
               ].map((area) => (
-                <div key={area.label} style={{ background: "var(--color-bg-soft)", borderRadius: 0, padding: "24px", border: `1.5px solid ${area.color}33`, position: "relative", overflow: "hidden" }}>
+                <div key={area.label} className="tile3d" style={{ ["--tile" as string]: area.color, borderRadius: 0, padding: "24px", border: `1.5px solid ${area.color}33`, position: "relative", overflow: "hidden" }}>
                   <div style={{ position: "absolute", top: 0, left: 0, right: 0, height: "4px", background: area.color }} />
                   <span style={{ display: "inline-block", background: area.color, color: "#fff", padding: "4px 14px", borderRadius: 0, fontFamily: "var(--font-en)", fontWeight: 800, fontSize: "13px", marginBottom: "12px", boxShadow: `0 4px 10px ${area.shadow}` }}>{area.label}</span>
                   <div style={{ fontFamily: "var(--font-en)", fontSize: "28px", fontWeight: 800, color: area.color, marginBottom: "10px", letterSpacing: "-0.02em" }}>{area.price}</div>
@@ -168,7 +168,7 @@ export default function PricePage() {
             </div>
 
             {/* エリアグループ */}
-            <div style={{ display: "grid", gridTemplateColumns: "repeat(3, 1fr)", gap: "12px" }} className="ship-grid">
+            <div style={{ display: "grid", gridTemplateColumns: "repeat(3, 1fr)", gap: "20px" }} className="ship-grid">
               {[
                 { group: "北日本", color: "#6366f1", rows: [["北海道", "¥2,350", "¥3,340"], ["北東北（青森・秋田・岩手）", "¥1,880", "¥2,830"], ["南東北（宮城・山形・福島）", "¥1,740", "¥2,700"]] },
                 { group: "関東・信越", color: "#3a73d1", rows: [["関東", "¥1,630", "¥2,570"], ["信越（長野・新潟）", "¥1,630", "¥2,570"]] },
@@ -177,7 +177,7 @@ export default function PricePage() {
                 { group: "九州", color: "#f5820a", rows: [["北九州（福岡・佐賀・長崎・大分）", "¥1,630", "¥2,570"], ["南九州（熊本・宮崎・鹿児島）", "¥1,630", "¥2,570"]] },
                 { group: "沖縄", color: "#e84a5f", rows: [["沖縄（ゆうパック）", "¥2,160", "¥3,180"]] },
               ].map((grp) => (
-                <div key={grp.group} style={{ background: "#fff", borderRadius: 0, overflow: "hidden", border: "1px solid var(--color-border)" }}>
+                <div key={grp.group} className="tile3d tile3d--sm" style={{ ["--tile" as string]: grp.color, borderRadius: 0, overflow: "hidden", border: "1px solid var(--color-border)" }}>
                   <div style={{ padding: "10px 16px", background: `${grp.color}12`, borderBottom: `2px solid ${grp.color}33`, fontWeight: 700, fontSize: "13px", color: grp.color }}>{grp.group}</div>
                   {grp.rows.map(([area, note, desk]) => (
                     <div key={area} style={{ padding: "12px 16px", borderBottom: "1px solid var(--color-border)", display: "grid", gridTemplateColumns: "1fr auto auto", gap: "8px", alignItems: "center" }}>
@@ -189,7 +189,7 @@ export default function PricePage() {
                 </div>
               ))}
             </div>
-            <div style={{ display: "flex", flexDirection: "column", gap: "8px", marginTop: "16px", padding: "16px 20px", background: "#fff", borderRadius: 0, border: "1px solid var(--color-border)" }}>
+            <div style={{ display: "flex", flexDirection: "column", gap: "8px", marginTop: "28px", padding: "16px 20px", background: "#fff", borderRadius: 0, border: "1px solid var(--color-border)" }}>
               <p style={{ margin: 0, fontSize: "13.5px", color: "var(--color-text-soft)" }}>※ 往復送料はお客様負担となります。</p>
               <p style={{ margin: 0, fontSize: "13.5px" }}><strong style={{ color: "#c0392b" }}>⚠️ 着払いでのお送りはお受けできません。必ず元払いでお送りください。</strong></p>
               <p style={{ margin: 0, fontSize: "13.5px", color: "var(--color-text-soft)" }}>※ 離島など一部地域は別途追加送料が必要な場合があります。</p>

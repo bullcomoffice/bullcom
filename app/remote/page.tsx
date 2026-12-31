@@ -147,14 +147,13 @@ export default function RemotePage() {
 
           {/* 手順 */}
           <h2 style={{ fontSize: "20px", marginBottom: "20px" }}>接続までの3ステップ</h2>
-          <div style={{ display: "flex", flexDirection: "column", gap: "16px", marginBottom: "40px" }}>
+          <div style={{ display: "flex", flexDirection: "column", gap: "22px", marginBottom: "40px" }}>
             {steps.map((s) => (
               <div
                 key={s.n}
-                style={{
+                className="tile3d tile3d--sm" style={{
                   display: "flex",
                   gap: "18px",
-                  background: "#fff",
                   border: "1px solid var(--color-border)",
                   borderRadius: 0,
                   padding: "22px 24px",

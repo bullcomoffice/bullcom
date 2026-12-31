@@ -32,10 +32,10 @@ export default function ContactPage() {
       {/* ===== 3つの連絡方法 ===== */}
       <section>
         <div className="container">
-          <div style={{ display: "grid", gridTemplateColumns: "repeat(3, 1fr)", gap: "20px" }} className="contact-opts">
+          <div style={{ display: "grid", gridTemplateColumns: "repeat(3, 1fr)", gap: "30px" }} className="contact-opts">
 
             {/* 電話 */}
-            <div style={{ background: "linear-gradient(135deg, #1e3a6f, #2c5fb8)", borderRadius: 0, padding: "36px 28px", textAlign: "center", position: "relative", overflow: "hidden" }}>
+            <div className="tile3d tile3d--solid" style={{ ["--tile" as string]: "#1e3a6f", background: "linear-gradient(135deg, #1e3a6f, #2c5fb8)", borderRadius: 0, padding: "36px 28px", textAlign: "center", position: "relative", overflow: "hidden" }}>
               <div aria-hidden="true" style={{ position: "absolute", right: "-30px", top: "-30px", width: "150px", height: "150px", background: "radial-gradient(closest-side, rgba(255,255,255,0.1), transparent)", borderRadius: "50%", pointerEvents: "none" }} />
               <div style={{ width: "64px", height: "64px", margin: "0 auto 20px", borderRadius: 0, display: "flex", alignItems: "center", justifyContent: "center", background: "rgba(255,255,255,0.15)", color: "#fff" }}>
                 <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
@@ -51,7 +51,7 @@ export default function ContactPage() {
             </div>
 
             {/* LINE */}
-            <div style={{ background: "linear-gradient(135deg, #06c755, #02a347)", borderRadius: 0, padding: "36px 28px", textAlign: "center", position: "relative", overflow: "hidden" }}>
+            <div className="tile3d tile3d--solid" style={{ ["--tile" as string]: "#02a347", background: "linear-gradient(135deg, #06c755, #02a347)", borderRadius: 0, padding: "36px 28px", textAlign: "center", position: "relative", overflow: "hidden" }}>
               <div aria-hidden="true" style={{ position: "absolute", right: "-30px", top: "-30px", width: "150px", height: "150px", background: "radial-gradient(closest-side, rgba(255,255,255,0.1), transparent)", borderRadius: "50%", pointerEvents: "none" }} />
               <div style={{ width: "64px", height: "64px", margin: "0 auto 20px", borderRadius: 0, display: "flex", alignItems: "center", justifyContent: "center", background: "rgba(255,255,255,0.15)", color: "#fff" }}>
                 <svg width="28" height="28" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C6.5 2 2 5.6 2 10c0 2.8 1.8 5.3 4.6 6.7-.1.6-.6 2.4-.7 2.7-.1.4.2.4.4.3.2-.1 2.6-1.8 3.7-2.5.7.1 1.3.1 2 .1 5.5 0 10-3.6 10-8.3S17.5 2 12 2z"/></svg>
@@ -67,7 +67,7 @@ export default function ContactPage() {
             </div>
 
             {/* フォーム */}
-            <div style={{ background: "linear-gradient(135deg, #f5820a, #c96200)", borderRadius: 0, padding: "36px 28px", textAlign: "center", position: "relative", overflow: "hidden" }}>
+            <div className="tile3d tile3d--solid" style={{ ["--tile" as string]: "#c96200", background: "linear-gradient(135deg, #f5820a, #c96200)", borderRadius: 0, padding: "36px 28px", textAlign: "center", position: "relative", overflow: "hidden" }}>
               <div aria-hidden="true" style={{ position: "absolute", right: "-30px", top: "-30px", width: "150px", height: "150px", background: "radial-gradient(closest-side, rgba(255,255,255,0.1), transparent)", borderRadius: "50%", pointerEvents: "none" }} />
               <div style={{ width: "64px", height: "64px", margin: "0 auto 20px", borderRadius: 0, display: "flex", alignItems: "center", justifyContent: "center", background: "rgba(255,255,255,0.15)", color: "#fff" }}>
                 <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/></svg>

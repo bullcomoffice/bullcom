@@ -89,7 +89,7 @@ export default async function BlogPage() {
               <div>
                 {/* フィーチャード記事 */}
                 {featured && (
-                  <Link href={`/blog/${featured.id}`} style={{ display: "grid", gridTemplateColumns: "1fr 1fr", background: "#fff", borderRadius: 0, overflow: "hidden", border: "1px solid var(--color-border)", textDecoration: "none", marginBottom: "24px", boxShadow: "0 4px 16px rgba(28,60,120,0.08)" }} className="featured-card">
+                  <Link href={`/blog/${featured.id}`} style={{ display: "grid", gridTemplateColumns: "1fr 1fr", borderRadius: 0, overflow: "hidden", border: "1px solid var(--color-border)", textDecoration: "none", marginBottom: "34px" }} className="tile3d featured-card">
                     {/* サムネイル */}
                     <div style={{ position: "relative", minHeight: "260px", background: "var(--color-bg-tint)" }}>
                       {featured.eyecatch ? (
@@ -118,11 +118,11 @@ export default async function BlogPage() {
                 )}
 
                 {/* 記事グリッド */}
-                <div style={{ display: "grid", gridTemplateColumns: "1fr 1fr", gap: "20px" }} className="post-grid">
+                <div style={{ display: "grid", gridTemplateColumns: "1fr 1fr", gap: "30px" }} className="post-grid">
                   {rest.map((post) => {
                     const color = catColors[post.category?.name ?? ""] ?? defaultColor;
                     return (
-                      <Link key={post.id} href={`/blog/${post.id}`} style={{ background: "#fff", borderRadius: 0, overflow: "hidden", border: "1px solid var(--color-border)", display: "flex", flexDirection: "column", textDecoration: "none", boxShadow: "0 2px 6px rgba(28,60,120,0.04)" }}>
+                      <Link key={post.id} href={`/blog/${post.id}`} className="tile3d" style={{ ["--tile" as string]: color, borderRadius: 0, overflow: "hidden", border: "1px solid var(--color-border)", display: "flex", flexDirection: "column", textDecoration: "none" }}>
                         <div style={{ height: "4px", background: color }} />
                         <div style={{ aspectRatio: "16/9", position: "relative", background: `linear-gradient(135deg, ${color}18, ${color}06)` }}>
                           {post.eyecatch ? (
