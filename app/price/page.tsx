@@ -92,6 +92,11 @@ export default function PricePage() {
                   items: [["新規パソコン設定A", "¥11,000"], ["新規パソコン設定B", "¥16,500"], ["リカバリーパックA", "¥16,500"], ["リカバリーパックB", "¥22,000"]],
                 },
                 {
+                  category: "部品交換", color: "#f5820a",
+                  icon: <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2"><rect x="4" y="3" width="16" height="18" rx="2"/><path d="M8 7h8"/><path d="M8 11h8"/><circle cx="12" cy="16.5" r="1"/></svg>,
+                  items: [["SSD交換（500GB・データ移行込み）", "¥33,000〜"]],
+                },
+                {
                   category: "セキュリティ・データ", color: "#e84a5f",
                   icon: <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2"><path d="M12 2 4 5v6c0 5 3.5 9.5 8 11 4.5-1.5 8-6 8-11V5z"/></svg>,
                   items: [["ウイルス診断・駆除", "¥8,800"], ["スパム診断・駆除", "¥8,800"], ["データバックアップ", "¥5,500〜"], ["データ移行", "¥11,000〜"]],
