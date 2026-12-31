@@ -107,13 +107,14 @@ export default function FaqPage() {
             {/* ===== 左：スティッキーナビ ===== */}
             <div style={{ position: "sticky", top: "100px" }} className="faq-sticky">
               <p style={{ fontFamily: "var(--font-en)", fontSize: "12px", fontWeight: 700, letterSpacing: "0.15em", color: "var(--color-text-muted)", marginBottom: "12px" }}>CATEGORIES</p>
-              <nav style={{ display: "flex", flexDirection: "column", gap: "6px" }}>
+              <nav style={{ display: "flex", flexDirection: "column", gap: "20px" }}>
                 {faqs.map((f) => (
-                  <a key={f.id} href={`#${f.id}`} className="faq-nav-link" style={{
+                  <a key={f.id} href={`#${f.id}`} className="faq-nav-link tile3d tile3d--sm" style={{
+                    ["--tile" as string]: f.color,
                     display: "flex", alignItems: "center", gap: "12px",
-                    padding: "12px 16px", borderRadius: 0,
-                    background: "#fff", border: "1px solid var(--color-border)",
-                    textDecoration: "none", transition: "all 0.15s",
+                    padding: "8px 16px", borderRadius: 0,
+                    border: "1px solid var(--color-border)",
+                    textDecoration: "none",
                     color: "var(--color-text)",
                   }}>
                     <span style={{ width: "32px", height: "32px", background: f.color, borderRadius: 0, display: "flex", alignItems: "center", justifyContent: "center", color: "#fff", flexShrink: 0 }}>{f.icon}</span>
@@ -127,7 +128,7 @@ export default function FaqPage() {
               </nav>
 
               {/* ミニCTAカード */}
-              <div style={{ marginTop: "24px", background: "linear-gradient(135deg, #1e3a6f, #2c5fb8)", borderRadius: 0, padding: "24px 20px" }}>
+              <div className="tile3d tile3d--solid tile3d--still" style={{ ["--tile" as string]: "#2c5fb8", marginTop: "32px", background: "linear-gradient(135deg, #1e3a6f, #2c5fb8)", borderRadius: 0, padding: "24px 20px" }}>
                 <p style={{ fontSize: "13px", color: "rgba(255,255,255,0.8)", marginBottom: "16px", lineHeight: 1.7 }}>解決しないことがあればお気軽にご相談ください。</p>
                 <div style={{ display: "flex", flexDirection: "column", gap: "8px" }}>
                   <a href="https://lin.ee/vX5z2Xf" target="_blank" rel="noopener noreferrer" className="btn btn-line" style={{ fontSize: "13px", padding: "10px 16px", justifyContent: "center" }}>LINEで相談</a>
@@ -137,12 +138,12 @@ export default function FaqPage() {
             </div>
 
             {/* ===== 右：FAQ本体 ===== */}
-            <div style={{ display: "flex", flexDirection: "column", gap: "24px" }}>
+            <div style={{ display: "flex", flexDirection: "column", gap: "36px" }}>
               {faqs.map((group) => (
-                <div key={group.id} id={group.id} style={{ background: "#fff", borderRadius: 0, overflow: "hidden", border: "1px solid var(--color-border)", boxShadow: "0 2px 8px rgba(28,60,120,0.04)" }}>
+                <div key={group.id} id={group.id} className="tile3d tile3d--still" style={{ ["--tile" as string]: group.color, borderRadius: 0, overflow: "hidden", border: "1px solid var(--color-border)" }}>
                   {/* カテゴリヘッダー */}
-                  <div style={{ display: "flex", alignItems: "center", gap: "14px", padding: "20px 28px", background: group.bg, borderBottom: `2px solid ${group.color}44` }}>
-                    <span style={{ width: "40px", height: "40px", background: group.color, borderRadius: 0, display: "flex", alignItems: "center", justifyContent: "center", color: "#fff", flexShrink: 0, boxShadow: `0 4px 12px ${group.color}44` }}>{group.icon}</span>
+                  <div style={{ display: "flex", alignItems: "center", gap: "20px", padding: "20px 28px", background: group.bg, borderBottom: `2px solid ${group.color}44` }}>
+                    <span className="icon3d" style={{ ["--icon" as string]: group.color, width: "40px", height: "40px", background: group.color, borderRadius: 0, display: "flex", alignItems: "center", justifyContent: "center", color: "#fff", flexShrink: 0 }}>{group.icon}</span>
                     <div>
                       <span style={{ fontFamily: "var(--font-en)", fontSize: "11px", fontWeight: 700, color: group.color, letterSpacing: "0.12em" }}>{group.num}</span>
                       <h2 style={{ fontSize: "18px", margin: 0, color: "var(--color-text)" }}>{group.label}</h2>

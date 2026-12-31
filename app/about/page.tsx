@@ -59,10 +59,10 @@ export default function AboutPage() {
           opacity: 0.06, pointerEvents: "none", zIndex: 0,
         }} />
         <div className="container" style={{ position: "relative", zIndex: 1 }}>
-          <div style={{ display: "grid", gridTemplateColumns: "1fr 1fr", gap: "32px", alignItems: "start" }} className="info-layout">
+          <div style={{ display: "grid", gridTemplateColumns: "1fr 1fr", gap: "36px", alignItems: "start" }} className="info-layout">
 
             {/* 左：基本情報 */}
-            <div style={{ background: "#fff", borderRadius: 0, overflow: "hidden", border: "1px solid var(--color-border)", boxShadow: "0 2px 8px rgba(28,60,120,0.04)" }}>
+            <div className="tile3d tile3d--still" style={{ borderRadius: 0, overflow: "hidden", border: "1px solid var(--color-border)" }}>
               <div style={{ padding: "20px 28px", background: "linear-gradient(135deg, #1e3a6f, #2c5fb8)", color: "#fff" }}>
                 <h2 style={{ fontSize: "18px", color: "#fff", margin: 0 }}>基本情報</h2>
               </div>
@@ -87,10 +87,10 @@ export default function AboutPage() {
             </div>
 
             {/* 右：連絡先 + 営業情報 */}
-            <div style={{ display: "flex", flexDirection: "column", gap: "20px" }}>
+            <div style={{ display: "flex", flexDirection: "column", gap: "32px" }}>
 
               {/* 連絡先 */}
-              <div style={{ background: "#fff", borderRadius: 0, overflow: "hidden", border: "1px solid var(--color-border)", boxShadow: "0 2px 8px rgba(28,60,120,0.04)" }}>
+              <div className="tile3d tile3d--still" style={{ ["--tile" as string]: "#2db87a", borderRadius: 0, overflow: "hidden", border: "1px solid var(--color-border)" }}>
                 <div style={{ padding: "20px 28px", background: "linear-gradient(135deg, #2db87a, #1a8a58)", color: "#fff" }}>
                   <h2 style={{ fontSize: "18px", color: "#fff", margin: 0 }}>連絡先</h2>
                 </div>
@@ -110,7 +110,7 @@ export default function AboutPage() {
               </div>
 
               {/* 営業時間 */}
-              <div style={{ background: "#fff", borderRadius: 0, overflow: "hidden", border: "1px solid var(--color-border)", boxShadow: "0 2px 8px rgba(28,60,120,0.04)" }}>
+              <div className="tile3d tile3d--still" style={{ ["--tile" as string]: "#f5820a", borderRadius: 0, overflow: "hidden", border: "1px solid var(--color-border)" }}>
                 <div style={{ padding: "20px 28px", background: "linear-gradient(135deg, #f5820a, #c96200)", color: "#fff" }}>
                   <h2 style={{ fontSize: "18px", color: "#fff", margin: 0 }}>営業時間・支払方法</h2>
                 </div>
@@ -142,7 +142,7 @@ export default function AboutPage() {
             <span className="section-head__eyebrow">MESSAGE</span>
             <h2>社名の由来・代表メッセージ</h2>
           </div>
-          <div style={{ display: "grid", gridTemplateColumns: "240px 1fr", gap: "48px", alignItems: "start", background: "#fff", border: "1px solid var(--color-border)", borderRadius: 0, padding: "48px", boxShadow: "0 4px 16px rgba(28,60,120,0.06)" }} className="message-block">
+          <div style={{ display: "grid", gridTemplateColumns: "240px 1fr", gap: "48px", alignItems: "start", border: "1px solid var(--color-border)", borderRadius: 0, padding: "48px" }} className="message-block tile3d tile3d--still">
             {/* ロゴ */}
             <div style={{ display: "flex", flexDirection: "column", alignItems: "center", gap: "16px" }}>
               <div style={{ width: "200px", height: "200px", borderRadius: 0, background: "var(--color-bg-tint)", border: "4px solid var(--color-primary-light)", display: "flex", alignItems: "center", justifyContent: "center", overflow: "hidden" }}>
@@ -203,7 +203,7 @@ export default function AboutPage() {
           </div>
           <div style={{ display: "grid", gridTemplateColumns: "1fr 320px", gap: "32px", alignItems: "start" }} className="access-layout">
             {/* マップ */}
-            <div style={{ borderRadius: 0, border: "1px solid var(--color-border)", overflow: "hidden", aspectRatio: "16/9" }}>
+            <div className="tile3d tile3d--still" style={{ borderRadius: 0, border: "1px solid var(--color-border)", overflow: "hidden", aspectRatio: "16/9" }}>
               <iframe
                 src="https://maps.google.com/maps?q=%E5%85%B5%E5%BA%AB%E7%9C%8C%E7%A5%9E%E6%88%B8%E5%B8%82%E8%A5%BF%E5%8C%BA%E4%BC%8A%E5%B7%9D%E8%B0%B7%E7%94%BA%E6%9C%89%E7%80%AC846-10&t=&z=17&ie=UTF8&iwloc=&output=embed"
                 width="100%" height="100%"
@@ -215,8 +215,8 @@ export default function AboutPage() {
               />
             </div>
             {/* 住所・連絡先 */}
-            <div style={{ display: "flex", flexDirection: "column", gap: "16px" }}>
-              <div style={{ background: "var(--color-bg-soft)", borderRadius: 0, padding: "24px", border: "1px solid var(--color-border)" }}>
+            <div style={{ display: "flex", flexDirection: "column", gap: "28px" }}>
+              <div className="tile3d tile3d--still" style={{ borderRadius: 0, padding: "24px", border: "1px solid var(--color-border)" }}>
                 <h3 style={{ fontSize: "16px", marginBottom: "16px", color: "var(--color-primary-dark)" }}>〒651-2113</h3>
                 <p style={{ fontSize: "15px", lineHeight: 1.8, margin: "0 0 16px", color: "var(--color-text)" }}>兵庫県神戸市西区<br />伊川谷町有瀬846-10<br />ギャラリエ1F</p>
                 <div style={{ display: "flex", flexDirection: "column", gap: "8px", fontSize: "14px", color: "var(--color-text-soft)" }}>
@@ -226,7 +226,7 @@ export default function AboutPage() {
                   <span>📅 定休日: 不定休</span>
                 </div>
               </div>
-              <a href="https://maps.google.com/?q=兵庫県神戸市西区伊川谷町有瀬846-10+ギャラリエ1F" target="_blank" rel="noopener noreferrer" style={{ display: "flex", alignItems: "center", justifyContent: "center", gap: "8px", background: "var(--color-primary)", color: "#fff", padding: "14px", borderRadius: 0, fontWeight: 600, fontSize: "14px", textDecoration: "none" }}>
+              <a href="https://maps.google.com/?q=兵庫県神戸市西区伊川谷町有瀬846-10+ギャラリエ1F" target="_blank" rel="noopener noreferrer" className="tile3d tile3d--solid" style={{ ["--tile" as string]: "#3a73d1", display: "flex", alignItems: "center", justifyContent: "center", gap: "8px", background: "var(--color-primary)", color: "#fff", padding: "14px", borderRadius: 0, fontWeight: 600, fontSize: "14px", textDecoration: "none" }}>
                 <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
                 Google Mapsで開く
               </a>

@@ -208,7 +208,7 @@ details summary::-webkit-details-marker { display: none; }
 /* ========================================
    立体タイル（tile3d）
    厚みのある板に見せる。右下の側面＝ずらした影を1pxずつ重ねたもの。
-   --tile に色を渡すと側面がその色になる。--sm は薄め、--dark は濃い背景用、--solid は色付きの面用。
+   --tile に色を渡すと側面がその色になる。--sm は薄め、--dark は濃い背景用、--solid は色付きの面用。--still は読む面用（マウスを乗せても動かない）。
    ======================================== */
 .tile3d {
   --tile: #4f8fe0;
@@ -250,7 +250,7 @@ details summary::-webkit-details-marker { display: none; }
 }
 .icon3d svg { filter: drop-shadow(1px 2px 1px rgba(0,0,0,.3)); }
 @media (hover: hover) and (prefers-reduced-motion: no-preference) {
-  .tile3d:hover { transform: translate(-3px, -5px); }
+  .tile3d:not(.tile3d--still):hover { transform: translate(-3px, -5px); }
 }
 
 /* ========================================
