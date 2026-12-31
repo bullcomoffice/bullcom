@@ -23,7 +23,7 @@ export default function ArticleCta() {
           <svg className="article-cta__arrow" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
         </a>
         <Link href="/contact" className="article-cta__btn article-cta__btn--form">
-          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="2"/><polyline points="22 6 12 13 2 6"/></svg>
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" aria-hidden="true"><rect x="2" y="4" width="20" height="16"/><polyline points="22 6 12 13 2 6"/></svg>
           <span className="article-cta__btn-text">
             <small>24時間受付</small>
             <strong>フォームで相談</strong>
@@ -40,17 +40,17 @@ export default function ArticleCta() {
         </a>
       </div>
       <style>{`
-        .article-cta { position: relative; overflow: hidden; margin-top: 32px; padding: 36px 40px; border-radius: var(--radius-lg); background-color: #0b2853; background-image: linear-gradient(135deg, rgba(9,31,68,.95), rgba(18,77,156,.9)), linear-gradient(to right, rgba(143,204,255,.08) 1px, transparent 1px), linear-gradient(to bottom, rgba(143,204,255,.08) 1px, transparent 1px); background-size: auto, 28px 28px, 28px 28px; box-shadow: var(--shadow-lg); }
-        .article-cta::before { content: ""; position: absolute; width: 300px; height: 300px; right: -110px; top: -150px; border: 1px solid rgba(142,201,255,.3); border-radius: 50%; box-shadow: 0 0 0 44px rgba(112,177,255,.06), 0 0 0 88px rgba(112,177,255,.04); pointer-events: none; }
+        .article-cta { position: relative; overflow: hidden; margin-top: 32px; padding: 36px 40px; border-radius: 0; background-color: #0b2853; background-image: linear-gradient(135deg, rgba(9,31,68,.95), rgba(18,77,156,.9)), linear-gradient(to right, rgba(143,204,255,.08) 1px, transparent 1px), linear-gradient(to bottom, rgba(143,204,255,.08) 1px, transparent 1px); background-size: auto, 28px 28px, 28px 28px; box-shadow: var(--shadow-lg); }
+        .article-cta::before { content: ""; position: absolute; width: 212px; height: 212px; right: -66px; top: -106px; transform: rotate(45deg); border: 1px solid rgba(142,201,255,.3); border-radius: 0; box-shadow: 0 0 0 44px rgba(112,177,255,.06), 0 0 0 88px rgba(112,177,255,.04); pointer-events: none; }
         .article-cta > * { position: relative; }
-        .article-cta__eyebrow { display: inline-flex; align-items: center; gap: 8px; margin-bottom: 12px; padding: 4px 10px; border: 1px solid rgba(147,209,255,.35); border-radius: 999px; background: rgba(3,23,55,.5); color: #b9ddff; font-family: "SF Mono", "Menlo", Consolas, monospace; font-size: 11px; font-weight: 700; letter-spacing: .12em; }
-        .article-cta__eyebrow b { width: 7px; height: 7px; border-radius: 50%; background: #55dfa4; box-shadow: 0 0 0 3px rgba(85,223,164,.25); }
+        .article-cta__eyebrow { display: inline-flex; align-items: center; gap: 8px; margin-bottom: 12px; padding: 4px 10px; border: 1px solid rgba(147,209,255,.35); border-radius: 0; background: rgba(3,23,55,.5); color: #b9ddff; font-family: "SF Mono", "Menlo", Consolas, monospace; font-size: 11px; font-weight: 700; letter-spacing: .12em; }
+        .article-cta__eyebrow b { width: 7px; height: 7px; border-radius: 0; background: #55dfa4; box-shadow: 0 0 0 3px rgba(85,223,164,.25); }
         .article-cta__title { margin: 0 0 6px; color: #fff; font-family: var(--font-display); font-size: 24px; font-weight: 700; line-height: 1.4; }
         .article-cta__lead { margin: 0 0 24px; color: #cfe0fa; font-size: 14px; line-height: 1.6; }
         .article-cta__actions { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px; }
         /* 電話を1段目いっぱいに、フォームと LINE を2段目に並べる（3つ横並びだとスマホで電話番号が収まらない） */
         .article-cta__btn--tel { grid-column: 1 / -1; }
-        .article-cta__btn { display: flex; align-items: center; gap: 14px; padding: 16px 20px; border-radius: 14px; color: #fff; text-decoration: none; transition: transform .15s, box-shadow .15s, background .15s; }
+        .article-cta__btn { display: flex; align-items: center; gap: 14px; padding: 16px 20px; border-radius: 0; color: #fff; text-decoration: none; transition: transform .15s, box-shadow .15s, background .15s; }
         .article-cta__btn:hover { color: #fff; transform: translateY(-2px); }
         .article-cta__btn--tel { background: linear-gradient(135deg, #3d8bff, #1f5fd0); box-shadow: 0 1px 0 rgba(255,255,255,.3) inset, 0 10px 24px rgba(10,40,100,.45); }
         .article-cta__btn--tel:hover { box-shadow: 0 1px 0 rgba(255,255,255,.3) inset, 0 14px 30px rgba(10,40,100,.55); }
@@ -71,7 +71,7 @@ export default function ArticleCta() {
           .article-cta__title { font-size: 18px; margin-bottom: 4px; }
           .article-cta__lead { font-size: 12px; margin-bottom: 14px; }
           .article-cta__actions { gap: 8px; }
-          .article-cta__btn { gap: 8px; padding: 12px 10px; border-radius: 12px; }
+          .article-cta__btn { gap: 8px; padding: 12px 10px; border-radius: 0; }
           .article-cta__btn svg { width: 18px; height: 18px; }
           .article-cta__arrow { display: none; }
           .article-cta__btn-text small { font-size: 10px; }

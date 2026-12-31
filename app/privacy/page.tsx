@@ -98,18 +98,18 @@ export default function PrivacyPage() {
                 {sections.map((s) => (
                   <a key={s.id} href={`#${s.id}`} style={{
                     display: "flex", alignItems: "center", gap: "10px",
-                    padding: "10px 14px", borderRadius: "var(--radius)",
+                    padding: "10px 14px", borderRadius: 0,
                     background: "#fff", border: "1px solid var(--color-border)",
                     textDecoration: "none", color: "var(--color-text)",
                     fontSize: "13px", fontWeight: 500, transition: "all 0.15s",
                   }} className="privacy-nav-link">
-                    <span style={{ flexShrink: 0, width: "24px", height: "24px", background: s.color, borderRadius: "6px", display: "flex", alignItems: "center", justifyContent: "center", color: "#fff", fontFamily: "var(--font-en)", fontWeight: 800, fontSize: "10px" }}>{s.num}</span>
+                    <span style={{ flexShrink: 0, width: "24px", height: "24px", background: s.color, borderRadius: 0, display: "flex", alignItems: "center", justifyContent: "center", color: "#fff", fontFamily: "var(--font-en)", fontWeight: 800, fontSize: "10px" }}>{s.num}</span>
                     <span style={{ fontSize: "12.5px", lineHeight: 1.4 }}>{s.title}</span>
                   </a>
                 ))}
               </nav>
 
-              <div style={{ marginTop: "20px", padding: "16px", background: "var(--color-bg-tint)", borderRadius: "var(--radius)", border: "1px solid var(--color-border)", fontSize: "12px", color: "var(--color-text-muted)", lineHeight: 1.7 }}>
+              <div style={{ marginTop: "20px", padding: "16px", background: "var(--color-bg-tint)", borderRadius: 0, border: "1px solid var(--color-border)", fontSize: "12px", color: "var(--color-text-muted)", lineHeight: 1.7 }}>
                 <strong style={{ color: "var(--color-text)", display: "block", marginBottom: "4px" }}>制定日</strong>
                 2026年5月<br />
                 BULLCOM
@@ -119,7 +119,7 @@ export default function PrivacyPage() {
             {/* ===== 右：本文 ===== */}
             <div>
               {/* はじめに */}
-              <div style={{ background: "linear-gradient(135deg, #1e3a6f, #2c5fb8)", borderRadius: "var(--radius-lg)", padding: "28px 32px", marginBottom: "24px", color: "#fff" }}>
+              <div style={{ background: "linear-gradient(135deg, #1e3a6f, #2c5fb8)", borderRadius: 0, padding: "28px 32px", marginBottom: "24px", color: "#fff" }}>
                 <p style={{ fontFamily: "var(--font-en)", fontSize: "12px", fontWeight: 700, letterSpacing: "0.15em", color: "rgba(255,255,255,0.6)", marginBottom: "10px" }}>INTRODUCTION</p>
                 <p style={{ margin: 0, color: "rgba(255,255,255,0.9)", lineHeight: 1.9, fontSize: "14.5px" }}>
                   パソコン修理・設定 BULLCOM（以下「当社」）は、お客様の個人情報の保護を重要な責務と考え、以下のとおりプライバシーポリシーを定めます。
@@ -129,10 +129,10 @@ export default function PrivacyPage() {
               {/* 各セクション */}
               <div style={{ display: "flex", flexDirection: "column", gap: "16px" }}>
                 {sections.map((sec) => (
-                  <div key={sec.id} id={sec.id} style={{ background: "#fff", borderRadius: "var(--radius-lg)", overflow: "hidden", border: "1px solid var(--color-border)", boxShadow: "0 2px 6px rgba(28,60,120,0.04)" }}>
+                  <div key={sec.id} id={sec.id} style={{ background: "#fff", borderRadius: 0, overflow: "hidden", border: "1px solid var(--color-border)", boxShadow: "0 2px 6px rgba(28,60,120,0.04)" }}>
                     {/* セクションヘッダー */}
                     <div style={{ display: "flex", alignItems: "center", gap: "14px", padding: "18px 24px", borderBottom: "1px solid var(--color-border)", background: `${sec.color}08` }}>
-                      <span style={{ flexShrink: 0, width: "36px", height: "36px", background: sec.color, borderRadius: "10px", display: "flex", alignItems: "center", justifyContent: "center", color: "#fff", boxShadow: `0 4px 10px ${sec.color}44` }}>{sec.icon}</span>
+                      <span style={{ flexShrink: 0, width: "36px", height: "36px", background: sec.color, borderRadius: 0, display: "flex", alignItems: "center", justifyContent: "center", color: "#fff", boxShadow: `0 4px 10px ${sec.color}44` }}>{sec.icon}</span>
                       <div>
                         <span style={{ fontFamily: "var(--font-en)", fontSize: "10px", fontWeight: 700, color: sec.color, letterSpacing: "0.1em" }}>{sec.num}</span>
                         <h2 style={{ fontSize: "16px", margin: 0, color: "var(--color-text)" }}>{sec.title}</h2>
@@ -155,7 +155,7 @@ export default function PrivacyPage() {
                       )}
 
                       {"contact" in sec && sec.contact && (
-                        <div style={{ marginTop: "16px", padding: "20px 24px", background: "var(--color-bg-soft)", borderRadius: "var(--radius)", border: "1px solid var(--color-border)", fontSize: "14.5px", lineHeight: 1.9 }}>
+                        <div style={{ marginTop: "16px", padding: "20px 24px", background: "var(--color-bg-soft)", borderRadius: 0, border: "1px solid var(--color-border)", fontSize: "14.5px", lineHeight: 1.9 }}>
                           <strong style={{ display: "block", marginBottom: "8px", color: "var(--color-text)" }}>パソコン修理・設定 BULLCOM</strong>
                           〒651-2113 兵庫県神戸市西区伊川谷町有瀬846-10 ギャラリエ1F<br />
                           TEL: <a href="tel:0789122656" style={{ color: "var(--color-primary)", fontWeight: 600 }}>078-912-2656</a><br />

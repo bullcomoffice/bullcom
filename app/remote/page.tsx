@@ -76,7 +76,7 @@ export default function RemotePage() {
             style={{
               background: "var(--color-bg-soft)",
               border: "1px solid var(--color-border)",
-              borderRadius: "var(--radius-lg)",
+              borderRadius: 0,
               padding: "24px 28px",
               marginBottom: "32px",
             }}
@@ -105,7 +105,7 @@ export default function RemotePage() {
               background: "#fff5f5",
               border: "1px solid #f3c2c2",
               borderLeft: "4px solid #d94a4a",
-              borderRadius: "var(--radius)",
+              borderRadius: 0,
               padding: "20px 24px",
               marginBottom: "32px",
             }}
@@ -156,7 +156,7 @@ export default function RemotePage() {
                   gap: "18px",
                   background: "#fff",
                   border: "1px solid var(--color-border)",
-                  borderRadius: "var(--radius-lg)",
+                  borderRadius: 0,
                   padding: "22px 24px",
                 }}
               >
@@ -165,7 +165,7 @@ export default function RemotePage() {
                     width: "40px",
                     height: "40px",
                     flexShrink: 0,
-                    borderRadius: "50%",
+                    borderRadius: 0,
                     background: "var(--color-primary)",
                     color: "#fff",
                     display: "flex",
@@ -191,7 +191,7 @@ export default function RemotePage() {
                         alt="BULLCOM Remote Support の画面。「使用中のID」の欄に番号が表示され、赤い枠で囲まれている"
                         width={328}
                         height={476}
-                        style={{ width: "100%", maxWidth: "280px", height: "auto", borderRadius: "8px", border: "1px solid var(--color-border)" }}
+                        style={{ width: "100%", maxWidth: "280px", height: "auto", borderRadius: 0, border: "1px solid var(--color-border)" }}
                       />
                       <p style={{ margin: "10px 0 0", fontSize: "14px", fontWeight: 700, color: "#b93030" }}>
                         ↑ 赤い枠の中の番号（使用中のID）をお読みください
@@ -212,7 +212,7 @@ export default function RemotePage() {
             style={{
               background: "var(--color-bg-soft)",
               border: "1px solid var(--color-border)",
-              borderRadius: "var(--radius-lg)",
+              borderRadius: 0,
               padding: "24px 28px",
             }}
           >

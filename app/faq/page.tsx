@@ -68,7 +68,7 @@ const faqs = [
   {
     id: "biz", num: "05", label: "法人向け",
     color: "#00b4d8", bg: "#f0faff",
-    icon: <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2"><rect x="2" y="7" width="20" height="14" rx="2"/><path d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"/></svg>,
+    icon: <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2"><rect x="2" y="7" width="20" height="14"/><path d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"/></svg>,
     items: [
       { q: "定期保守サポート契約とはどんな内容ですか？", a: "定期保守サポートはございません。リモートサポート契約がございますので、そちらをご活用ください。" },
       { q: "急なトラブルにも対応してもらえますか？", a: "基本対応しておりますが、内容や予約次第では承れないケースがございます。" },
@@ -111,12 +111,12 @@ export default function FaqPage() {
                 {faqs.map((f) => (
                   <a key={f.id} href={`#${f.id}`} className="faq-nav-link" style={{
                     display: "flex", alignItems: "center", gap: "12px",
-                    padding: "12px 16px", borderRadius: "var(--radius-lg)",
+                    padding: "12px 16px", borderRadius: 0,
                     background: "#fff", border: "1px solid var(--color-border)",
                     textDecoration: "none", transition: "all 0.15s",
                     color: "var(--color-text)",
                   }}>
-                    <span style={{ width: "32px", height: "32px", background: f.color, borderRadius: "8px", display: "flex", alignItems: "center", justifyContent: "center", color: "#fff", flexShrink: 0 }}>{f.icon}</span>
+                    <span style={{ width: "32px", height: "32px", background: f.color, borderRadius: 0, display: "flex", alignItems: "center", justifyContent: "center", color: "#fff", flexShrink: 0 }}>{f.icon}</span>
                     <div>
                       <div style={{ fontFamily: "var(--font-en)", fontSize: "10px", color: "var(--color-text-muted)", letterSpacing: "0.1em" }}>{f.num}</div>
                       <div style={{ fontWeight: 600, fontSize: "14px" }}>{f.label}</div>
@@ -127,11 +127,11 @@ export default function FaqPage() {
               </nav>
 
               {/* ミニCTAカード */}
-              <div style={{ marginTop: "24px", background: "linear-gradient(135deg, #1e3a6f, #2c5fb8)", borderRadius: "var(--radius-lg)", padding: "24px 20px" }}>
+              <div style={{ marginTop: "24px", background: "linear-gradient(135deg, #1e3a6f, #2c5fb8)", borderRadius: 0, padding: "24px 20px" }}>
                 <p style={{ fontSize: "13px", color: "rgba(255,255,255,0.8)", marginBottom: "16px", lineHeight: 1.7 }}>解決しないことがあればお気軽にご相談ください。</p>
                 <div style={{ display: "flex", flexDirection: "column", gap: "8px" }}>
                   <a href="https://lin.ee/vX5z2Xf" target="_blank" rel="noopener noreferrer" className="btn btn-line" style={{ fontSize: "13px", padding: "10px 16px", justifyContent: "center" }}>LINEで相談</a>
-                  <Link href="/contact" style={{ display: "flex", alignItems: "center", justifyContent: "center", background: "rgba(255,255,255,0.12)", border: "1px solid rgba(255,255,255,0.25)", color: "#fff", padding: "10px 16px", borderRadius: "var(--radius)", fontWeight: 600, fontSize: "13px", textDecoration: "none" }}>お問い合わせ</Link>
+                  <Link href="/contact" style={{ display: "flex", alignItems: "center", justifyContent: "center", background: "rgba(255,255,255,0.12)", border: "1px solid rgba(255,255,255,0.25)", color: "#fff", padding: "10px 16px", borderRadius: 0, fontWeight: 600, fontSize: "13px", textDecoration: "none" }}>お問い合わせ</Link>
                 </div>
               </div>
             </div>
@@ -139,10 +139,10 @@ export default function FaqPage() {
             {/* ===== 右：FAQ本体 ===== */}
             <div style={{ display: "flex", flexDirection: "column", gap: "24px" }}>
               {faqs.map((group) => (
-                <div key={group.id} id={group.id} style={{ background: "#fff", borderRadius: "var(--radius-lg)", overflow: "hidden", border: "1px solid var(--color-border)", boxShadow: "0 2px 8px rgba(28,60,120,0.04)" }}>
+                <div key={group.id} id={group.id} style={{ background: "#fff", borderRadius: 0, overflow: "hidden", border: "1px solid var(--color-border)", boxShadow: "0 2px 8px rgba(28,60,120,0.04)" }}>
                   {/* カテゴリヘッダー */}
                   <div style={{ display: "flex", alignItems: "center", gap: "14px", padding: "20px 28px", background: group.bg, borderBottom: `2px solid ${group.color}44` }}>
-                    <span style={{ width: "40px", height: "40px", background: group.color, borderRadius: "10px", display: "flex", alignItems: "center", justifyContent: "center", color: "#fff", flexShrink: 0, boxShadow: `0 4px 12px ${group.color}44` }}>{group.icon}</span>
+                    <span style={{ width: "40px", height: "40px", background: group.color, borderRadius: 0, display: "flex", alignItems: "center", justifyContent: "center", color: "#fff", flexShrink: 0, boxShadow: `0 4px 12px ${group.color}44` }}>{group.icon}</span>
                     <div>
                       <span style={{ fontFamily: "var(--font-en)", fontSize: "11px", fontWeight: 700, color: group.color, letterSpacing: "0.12em" }}>{group.num}</span>
                       <h2 style={{ fontSize: "18px", margin: 0, color: "var(--color-text)" }}>{group.label}</h2>
@@ -161,7 +161,7 @@ export default function FaqPage() {
                         }}>
                           <span style={{
                             flexShrink: 0, width: "28px", height: "28px",
-                            background: group.color, color: "#fff", borderRadius: "7px",
+                            background: group.color, color: "#fff", borderRadius: 0,
                             display: "flex", alignItems: "center", justifyContent: "center",
                             fontFamily: "var(--font-en)", fontWeight: 800, fontSize: "13px",
                           }}>Q</span>
@@ -169,7 +169,7 @@ export default function FaqPage() {
                           <svg style={{ marginLeft: "auto", color: group.color, flexShrink: 0 }} width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.5"><polyline points="6 9 12 15 18 9"/></svg>
                         </summary>
                         <div style={{ display: "flex", gap: "16px", padding: "16px 28px 20px", background: group.bg }}>
-                          <span style={{ flexShrink: 0, width: "28px", height: "28px", background: "rgba(255,255,255,0.8)", border: `1.5px solid ${group.color}55`, color: group.color, borderRadius: "7px", display: "flex", alignItems: "center", justifyContent: "center", fontFamily: "var(--font-en)", fontWeight: 800, fontSize: "13px" }}>A</span>
+                          <span style={{ flexShrink: 0, width: "28px", height: "28px", background: "rgba(255,255,255,0.8)", border: `1.5px solid ${group.color}55`, color: group.color, borderRadius: 0, display: "flex", alignItems: "center", justifyContent: "center", fontFamily: "var(--font-en)", fontWeight: 800, fontSize: "13px" }}>A</span>
                           <p style={{ margin: 0, color: "var(--color-text-soft)", fontSize: "14.5px", lineHeight: 1.85 }}>{item.a}</p>
                         </div>
                       </details>

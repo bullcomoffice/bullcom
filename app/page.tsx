@@ -104,9 +104,9 @@ export default async function HomePage() {
               fontFamily: "var(--font-en)", fontSize: "13px", fontWeight: 600,
               letterSpacing: "0.18em", color: "rgba(255,255,255,0.85)",
               background: "rgba(255,255,255,0.12)", border: "1px solid rgba(255,255,255,0.25)",
-              padding: "6px 14px", borderRadius: "999px", marginBottom: "24px",
+              padding: "6px 14px", borderRadius: 0, marginBottom: "24px",
             }}>
-              <span style={{ width: "6px", height: "6px", background: "#6495ED", borderRadius: "50%" }} />
+              <span style={{ width: "6px", height: "6px", background: "#6495ED", borderRadius: 0 }} />
               SINCE 2002 · KOBE / AKASHI
             </div>
 
@@ -154,7 +154,7 @@ export default async function HomePage() {
                 style={{ padding: "16px 24px", fontSize: "15px", background: "#fff", color: "var(--color-primary-dark)", borderColor: "#c8dcf4" }}
               >
                 <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
-                  <rect x="2" y="3" width="20" height="14" rx="2" />
+                  <rect x="2" y="3" width="20" height="14" />
                   <path d="M8 21h8" /><path d="M12 17v4" />
                   <path d="M12 6v5" /><polyline points="9.5 8.5 12 11 14.5 8.5" />
                 </svg>
@@ -165,7 +165,7 @@ export default async function HomePage() {
             <div style={{ display: "flex", gap: "24px", flexWrap: "wrap", paddingTop: "24px", borderTop: "1px solid rgba(255,255,255,0.2)" }}>
               {["持ち込み診断 無料", "神戸市・明石市 出張一律¥5,500", "個人・法人どちらも対応"].map((text) => (
                 <span key={text} style={{ display: "flex", alignItems: "center", gap: "10px", fontSize: "14px", fontWeight: 600, color: "rgba(255,255,255,0.85)" }}>
-                  <span style={{ width: "32px", height: "32px", background: "rgba(100,149,237,0.25)", borderRadius: "50%", display: "inline-flex", alignItems: "center", justifyContent: "center", color: "#6495ED", flexShrink: 0 }}>
+                  <span style={{ width: "32px", height: "32px", background: "rgba(100,149,237,0.25)", borderRadius: 0, display: "inline-flex", alignItems: "center", justifyContent: "center", color: "#6495ED", flexShrink: 0 }}>
                     <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.5"><polyline points="20 6 9 17 4 12"/></svg>
                   </span>
                   {text}
@@ -178,7 +178,7 @@ export default async function HomePage() {
             <div style={{
               position: "absolute", top: "20px", left: "-10px",
               background: "linear-gradient(135deg, #fff, #fff5f8)", border: "1px solid #ffd4e1",
-              borderRadius: "14px", padding: "14px 18px",
+              borderRadius: 0, padding: "14px 18px",
               boxShadow: "0 12px 30px rgba(28,60,120,0.14)",
               display: "flex", alignItems: "center", gap: "12px", fontSize: "13px", zIndex: 2,
             }}>
@@ -191,7 +191,7 @@ export default async function HomePage() {
             <div style={{
               position: "absolute", bottom: "60px", right: "-10px",
               background: "#fff", border: "1px solid var(--color-border)",
-              borderRadius: "14px", padding: "14px 18px",
+              borderRadius: 0, padding: "14px 18px",
               boxShadow: "0 12px 30px rgba(28,60,120,0.14)",
               display: "flex", alignItems: "center", gap: "12px", fontSize: "13px", zIndex: 2,
             }}>
@@ -274,13 +274,13 @@ export default async function HomePage() {
             ].map((card) => (
               <div key={card.num} style={{
                 padding: "36px 28px 32px", background: "#fff",
-                border: "1px solid var(--color-border)", borderRadius: "var(--radius-lg)",
+                border: "1px solid var(--color-border)", borderRadius: 0,
                 position: "relative", overflow: "hidden",
                 transition: "transform 0.2s, box-shadow 0.2s",
               }}>
                 <div style={{ position: "absolute", top: 0, left: 0, right: 0, height: "4px", background: "linear-gradient(90deg, var(--color-primary-light), var(--color-primary))" }} />
                 <span style={{ position: "absolute", top: "24px", right: "28px", fontFamily: "var(--font-en)", fontSize: "56px", fontWeight: 900, color: "rgba(226,71,122,0.18)", lineHeight: 1, letterSpacing: "-0.04em" }}>{card.num}</span>
-                <div style={{ width: "64px", height: "64px", background: "linear-gradient(135deg, var(--color-primary), var(--color-primary-dark))", borderRadius: "16px", display: "flex", alignItems: "center", justifyContent: "center", color: "#fff", marginBottom: "24px", boxShadow: "0 8px 20px rgba(44,95,184,0.3)" }}>
+                <div style={{ width: "64px", height: "64px", background: "linear-gradient(135deg, var(--color-primary), var(--color-primary-dark))", borderRadius: 0, display: "flex", alignItems: "center", justifyContent: "center", color: "#fff", marginBottom: "24px", boxShadow: "0 8px 20px rgba(44,95,184,0.3)" }}>
                   {card.icon}
                 </div>
                 <span style={{ display: "inline-block", fontFamily: "var(--font-en)", fontSize: "11px", color: "var(--color-primary)", fontWeight: 700, letterSpacing: "0.15em", marginBottom: "6px" }}>{card.key}</span>
@@ -325,7 +325,7 @@ export default async function HomePage() {
             {latestPosts.map((post) => (
               <Link key={post.id} href={`/blog/${post.id}`} style={{
                 background: "rgba(255,255,255,0.18)", backdropFilter: "blur(8px)",
-                borderRadius: "var(--radius-lg)",
+                borderRadius: 0,
                 overflow: "hidden", border: "1px solid rgba(255,255,255,0.3)",
                 transition: "transform 0.18s, box-shadow 0.18s, background 0.18s",
                 display: "flex", flexDirection: "column", textDecoration: "none",
@@ -339,7 +339,7 @@ export default async function HomePage() {
                 <div style={{ padding: "22px", flex: 1, display: "flex", flexDirection: "column", gap: "10px" }}>
                   <div style={{ display: "flex", gap: "10px", alignItems: "center", fontSize: "12px", color: "rgba(255,255,255,0.5)", fontFamily: "var(--font-en)" }}>
                     {post.category && (
-                      <span style={{ display: "inline-block", padding: "3px 10px", background: catColors[post.category.name] ?? defaultCatColor, color: "#fff", fontSize: "12px", borderRadius: "999px", fontWeight: 700 }}>{post.category.name}</span>
+                      <span style={{ display: "inline-block", padding: "3px 10px", background: catColors[post.category.name] ?? defaultCatColor, color: "#fff", fontSize: "12px", borderRadius: 0, fontWeight: 700 }}>{post.category.name}</span>
                     )}
                     <span>{formatDate(post.publishedAt ?? post.createdAt)}</span>
                   </div>
@@ -362,24 +362,24 @@ export default async function HomePage() {
           </div>
           <div style={{ display: "grid", gridTemplateColumns: "repeat(4, 1fr)", gap: "20px" }} className="service-grid">
             {[
-              { color: ["#3a73d1","#1e4a99"], shadow: "rgba(44,95,184,0.28)",  border: "#3a73d1", icon: <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2"><rect x="2" y="3" width="20" height="14" rx="2"/><line x1="8" y1="21" x2="16" y2="21"/><line x1="12" y1="17" x2="12" y2="21"/></svg>, title: "新規パソコン設定", desc: "開梱・設置・初期設定・周辺機器接続まで", price: "¥11,000〜" },
+              { color: ["#3a73d1","#1e4a99"], shadow: "rgba(44,95,184,0.28)",  border: "#3a73d1", icon: <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2"><rect x="2" y="3" width="20" height="14"/><line x1="8" y1="21" x2="16" y2="21"/><line x1="12" y1="17" x2="12" y2="21"/></svg>, title: "新規パソコン設定", desc: "開梱・設置・初期設定・周辺機器接続まで", price: "¥11,000〜" },
               { color: ["#e84a5f","#b32244"], shadow: "rgba(232,74,95,0.28)",   border: "#e84a5f", icon: <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2"><path d="M12 2 4 5v6c0 5 3.5 9.5 8 11 4.5-1.5 8-6 8-11V5z"/></svg>, title: "ウイルス診断・駆除", desc: "感染の有無を確認し、安全に駆除します", price: "¥8,800" },
               { color: ["#2db87a","#1a8a58"], shadow: "rgba(45,184,122,0.28)",  border: "#2db87a", icon: <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2"><path d="M21 12a9 9 0 1 1-6.2-8.55"/><polyline points="21 4 21 10 15 10"/></svg>, title: "リカバリーパック", desc: "初期化・初期設定・Office・アップデート", price: "¥16,500〜" },
               { color: ["#9b59d4","#7340aa"], shadow: "rgba(155,89,212,0.28)",  border: "#9b59d4", icon: <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2"><ellipse cx="12" cy="5" rx="9" ry="3"/><path d="M3 5v14a9 3 0 0 0 18 0V5"/><path d="M3 12a9 3 0 0 0 18 0"/></svg>, title: "データ移行 / バックアップ", desc: "大切なデータを安全に保存・移行", price: "¥5,500〜" },
               { color: ["#00b4d8","#0077a8"], shadow: "rgba(0,180,216,0.28)",   border: "#00b4d8", icon: <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2"><path d="M5 12.55a11 11 0 0 1 14.08 0"/><path d="M1.42 9a16 16 0 0 1 21.16 0"/><path d="M8.53 16.11a6 6 0 0 1 6.95 0"/><line x1="12" y1="20" x2="12" y2="20.01"/></svg>, title: "Wi-Fi・ルーター設定", desc: "接続設定・速度改善・買い替え対応", price: "¥2,200〜" },
               { color: ["#f5820a","#c96200"], shadow: "rgba(245,130,10,0.28)",  border: "#f5820a", icon: <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>, title: "メール設定", desc: "メールソフトの設定・移行", price: "¥2,200" },
               { color: ["#6366f1","#4338ca"], shadow: "rgba(99,102,241,0.28)",  border: "#6366f1", icon: <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2"><polyline points="6 9 6 2 18 2 18 9"/><path d="M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2"/><rect x="6" y="14" width="12" height="8"/></svg>, title: "プリンター設定", desc: "プリンター接続・初期設定", price: "¥3,300" },
-              { color: ["#ec4899","#be185d"], shadow: "rgba(236,72,153,0.28)",  border: "#ec4899", icon: <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="M9 9h6v6H9z"/></svg>, title: "リモートサポート", desc: "遠隔で年間契約サポート（月3回）", price: "¥11,000 / 年" },
+              { color: ["#ec4899","#be185d"], shadow: "rgba(236,72,153,0.28)",  border: "#ec4899", icon: <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2"><rect x="3" y="3" width="18" height="18"/><path d="M9 9h6v6H9z"/></svg>, title: "リモートサポート", desc: "遠隔で年間契約サポート（月3回）", price: "¥11,000 / 年" },
             ].map((svc) => (
               <div key={svc.title} style={{
                 background: "linear-gradient(180deg, #ffffff 0%, #f9fafb 100%)",
-                border: `1px solid ${svc.border}22`, borderRadius: "var(--radius-lg)",
+                border: `1px solid ${svc.border}22`, borderRadius: 0,
                 padding: "28px 22px 24px", transition: "transform 0.18s, box-shadow 0.18s, border-color 0.18s",
                 position: "relative", overflow: "hidden",
                 boxShadow: "0 2px 6px rgba(0,0,0,0.04)",
               }}>
                 <div style={{ position: "absolute", top: 0, left: 0, right: 0, height: "4px", background: `linear-gradient(90deg, ${svc.color[0]}, ${svc.color[1]})` }} />
-                <div style={{ width: "52px", height: "52px", background: `linear-gradient(135deg, ${svc.color[0]}, ${svc.color[1]})`, borderRadius: "14px", display: "flex", alignItems: "center", justifyContent: "center", color: "#fff", marginBottom: "18px", boxShadow: `0 6px 14px ${svc.shadow}` }}>
+                <div style={{ width: "52px", height: "52px", background: `linear-gradient(135deg, ${svc.color[0]}, ${svc.color[1]})`, borderRadius: 0, display: "flex", alignItems: "center", justifyContent: "center", color: "#fff", marginBottom: "18px", boxShadow: `0 6px 14px ${svc.shadow}` }}>
                   {svc.icon}
                 </div>
                 <h3 style={{ fontSize: "17px", marginBottom: "8px", lineHeight: 1.45 }}>{svc.title}</h3>
@@ -410,8 +410,9 @@ export default async function HomePage() {
           </div>
           <div style={{ display: "grid", gridTemplateColumns: "1fr 1fr", gap: "40px", alignItems: "center" }} className="area-grid">
             {/* マップ */}
-            <div style={{ aspectRatio: "1.1", background: "radial-gradient(circle at 50% 53%, rgba(255,255,255,0.6), transparent 40%), linear-gradient(135deg, #eef4fb, #dde7f5)", borderRadius: "var(--radius-lg)", border: "1px solid var(--color-border)", position: "relative", overflow: "hidden" }}>
-              <span style={{ position: "absolute", top: "16px", left: "16px", fontFamily: "'Inter',monospace", fontSize: "11px", color: "var(--color-text-muted)", letterSpacing: "0.15em", background: "rgba(255,255,255,0.9)", padding: "4px 8px", borderRadius: "4px", zIndex: 5 }}>MAP: 出張対応エリア</span>
+            <div>
+            <div className="area-map" style={{ aspectRatio: "1.1", background: "radial-gradient(circle at 50% 53%, rgba(255,255,255,0.6), transparent 40%), linear-gradient(135deg, #eef4fb, #dde7f5)", borderRadius: 0, border: "1px solid var(--color-border)", position: "relative", overflow: "hidden" }}>
+              <span style={{ position: "absolute", bottom: "14px", left: "14px", fontFamily: "'Inter',monospace", fontSize: "11px", color: "var(--color-text-muted)", letterSpacing: "0.15em", background: "rgba(255,255,255,0.9)", padding: "4px 8px", borderRadius: 0, zIndex: 5 }}>MAP: 出張対応エリア</span>
               {/* リング */}
               {[
                 { cls: "far", size: "88%", color: "rgba(245,158,44,0.06)", border: "1.5px dashed rgba(245,158,44,0.5)", label: "~50km", labelColor: "#c9881a", labelBorder: "rgba(245,158,44,0.6)" },
@@ -419,30 +420,30 @@ export default async function HomePage() {
                 { cls: "near", size: "38%", color: "radial-gradient(circle, rgba(38,128,90,0.18), rgba(38,128,90,0.05) 70%, transparent)", border: "2px solid rgba(38,128,90,0.4)", label: "~15km", labelColor: "#2c8068", labelBorder: "rgba(38,128,90,0.4)" },
               ].map((ring) => (
                 <div key={ring.cls} style={{ position: "absolute", left: "50%", top: "53%", transform: "translate(-50%,-50%)", width: ring.size, aspectRatio: 1, borderRadius: "50%", background: ring.color, border: ring.border, pointerEvents: "none" }}>
-                  <span style={{ position: "absolute", top: "-10px", left: "50%", transform: "translateX(-50%)", fontFamily: "'Inter',monospace", fontSize: "10px", letterSpacing: "0.1em", fontWeight: 700, background: "#fff", padding: "3px 7px", borderRadius: "3px", whiteSpace: "nowrap", color: ring.labelColor, border: `1px solid ${ring.labelBorder}` }}>{ring.label}</span>
+                  <span style={{ position: "absolute", top: "-10px", left: "50%", transform: "translateX(-50%)", fontFamily: "'Inter',monospace", fontSize: "10px", letterSpacing: "0.1em", fontWeight: 700, background: "#fff", padding: "3px 7px", borderRadius: 0, whiteSpace: "nowrap", color: ring.labelColor, border: `1px solid ${ring.labelBorder}` }}>{ring.label}</span>
                 </div>
               ))}
-              {/* ピン */}
-              <div style={{ position: "absolute", left: "50%", top: "53%", width: "30px", height: "30px", background: "linear-gradient(135deg, #d6486f, #b3214e)", borderRadius: "50% 50% 50% 0", transform: "rotate(-45deg) translate(0,-50%)", boxShadow: "0 6px 16px rgba(179,33,78,0.5), 0 0 0 4px rgba(214,72,111,0.2)", zIndex: 3 }}>
-                <span style={{ position: "absolute", transform: "rotate(45deg)", top: "-10px", left: "30px", fontSize: "11px", fontWeight: 800, background: "#b3214e", color: "#fff", padding: "2px 7px", borderRadius: "3px", whiteSpace: "nowrap" }}>神戸市西区（拠点）</span>
-              </div>
+              {/* ピン。拠点からの方角と距離の輪に合わせて置く。札は重ならないよう上下に振り分ける（スマホ幅でも確認すること） */}
               {[
-                { left: "56%", top: "50%", size: "22px", bg: "linear-gradient(135deg,#3fb287,#2c8068)", shadow: "0 4px 10px rgba(38,128,90,0.4)", name: "神戸" },
-                { left: "44%", top: "58%", size: "22px", bg: "linear-gradient(135deg,#3fb287,#2c8068)", shadow: "0 4px 10px rgba(38,128,90,0.4)", name: "加古川" },
-                { left: "64%", top: "44%", size: "18px", bg: "linear-gradient(135deg,#4a7fd6,#2c5fb8)", shadow: "0 4px 10px rgba(44,95,184,0.35)", name: "大阪" },
-                { left: "35%", top: "64%", size: "18px", bg: "linear-gradient(135deg,#4a7fd6,#2c5fb8)", shadow: "0 4px 10px rgba(44,95,184,0.35)", name: "姫路" },
-                { left: "60%", top: "36%", size: "18px", bg: "linear-gradient(135deg,#4a7fd6,#2c5fb8)", shadow: "0 4px 10px rgba(44,95,184,0.35)", name: "西宮" },
-                { left: "72%", top: "30%", size: "14px", bg: "linear-gradient(135deg,#f5a83c,#d97706)", shadow: "0 3px 8px rgba(245,158,44,0.4)", name: "京都" },
+                { left: "50%", top: "53%", size: 24, bg: "linear-gradient(135deg, #d6486f, #b3214e)", shadow: "0 6px 16px rgba(179,33,78,0.5), 0 0 0 4px rgba(214,72,111,0.2)", name: "神戸市西区（拠点）", side: "bottom", base: true },
+                { left: "67.5%", top: "53%", size: 16, bg: "linear-gradient(135deg,#3fb287,#2c8068)", shadow: "0 4px 10px rgba(38,128,90,0.4)", name: "神戸", side: "top" },
+                { left: "29%", top: "44%", size: 16, bg: "linear-gradient(135deg,#3fb287,#2c8068)", shadow: "0 4px 10px rgba(38,128,90,0.4)", name: "加古川", side: "bottom" },
+                { left: "88%", top: "52%", size: 14, bg: "linear-gradient(135deg,#4a7fd6,#2c5fb8)", shadow: "0 4px 10px rgba(44,95,184,0.35)", name: "大阪", side: "bottom" },
+                { left: "19%", top: "36%", size: 14, bg: "linear-gradient(135deg,#4a7fd6,#2c5fb8)", shadow: "0 4px 10px rgba(44,95,184,0.35)", name: "姫路", side: "top" },
+                { left: "80.5%", top: "45%", size: 14, bg: "linear-gradient(135deg,#4a7fd6,#2c5fb8)", shadow: "0 4px 10px rgba(44,95,184,0.35)", name: "西宮", side: "top" },
+                { left: "92%", top: "27%", size: 12, bg: "linear-gradient(135deg,#f5a83c,#d97706)", shadow: "0 3px 8px rgba(245,158,44,0.4)", name: "京都", side: "top" },
               ].map((pin) => (
-                <div key={pin.name} style={{ position: "absolute", left: pin.left, top: pin.top, width: pin.size, height: pin.size, background: pin.bg, borderRadius: "50% 50% 50% 0", transform: "rotate(-45deg) translate(0,-50%)", boxShadow: pin.shadow, zIndex: 3 }}>
-                  <span style={{ position: "absolute", transform: "rotate(45deg)", top: "-6px", left: "26px", fontSize: "11px", fontWeight: 700, background: "#fff", padding: "2px 7px", borderRadius: "3px", whiteSpace: "nowrap", color: "#1e3a6f", boxShadow: "0 2px 6px rgba(0,0,0,0.08)" }}>{pin.name}</span>
+                <div key={pin.name} className="area-pin" style={{ position: "absolute", left: pin.left, top: pin.top, zIndex: 3 }}>
+                  <span style={{ position: "absolute", left: -pin.size / 2, top: -pin.size / 2, width: pin.size, height: pin.size, background: pin.bg, transform: "rotate(45deg)", boxShadow: pin.shadow }} />
+                  <span className="area-pin__label" style={{ position: "absolute", left: 0, [pin.side === "top" ? "bottom" : "top"]: pin.size * 0.7 + (pin.base ? 7 : 4), transform: "translateX(-50%)", fontSize: "11px", lineHeight: 1.6, fontWeight: pin.base ? 800 : 700, background: pin.base ? "#b3214e" : "#fff", color: pin.base ? "#fff" : "#1e3a6f", padding: "2px 7px", whiteSpace: "nowrap", boxShadow: "0 2px 6px rgba(0,0,0,0.08)" }}>{pin.name}</span>
                 </div>
               ))}
-              {/* 凡例 */}
-              <div style={{ position: "absolute", bottom: "14px", left: "14px", background: "rgba(255,255,255,0.92)", border: "1px solid var(--color-border)", borderRadius: "6px", padding: "10px 12px", display: "grid", gap: "6px", fontSize: "11px", zIndex: 5 }}>
+            </div>
+              {/* 凡例（図の中に置くと狭い幅で札と重なるので、図の下に出す） */}
+              <div style={{ marginTop: "12px", display: "flex", flexWrap: "wrap", gap: "6px 18px", fontSize: "12px" }}>
                 {[{ color: "#b3214e", label: "拠点（神戸市西区）" }, { color: "#2c8068", label: "近郊エリア" }, { color: "#2c5fb8", label: "中距離エリア" }, { color: "#d97706", label: "遠方エリア" }].map((item) => (
                   <div key={item.label} style={{ display: "flex", alignItems: "center", gap: "8px" }}>
-                    <span style={{ width: "10px", height: "10px", borderRadius: "50%", background: item.color, flexShrink: 0 }} />
+                    <span style={{ width: "10px", height: "10px", borderRadius: 0, background: item.color, flexShrink: 0 }} />
                     {item.label}
                   </div>
                 ))}
@@ -457,7 +458,7 @@ export default async function HomePage() {
                 { name: "エリアC", color: "linear-gradient(135deg,#f5a83c,#d97706)", desc: "養父市・朝来市・豊岡市・京都府亀岡市", fee: "¥16,500" },
               ].map((area) => (
                 <div key={area.name} style={{ display: "grid", gridTemplateColumns: "80px 1fr 100px", gap: "12px", padding: "14px 0", borderBottom: "1px solid var(--color-border)", alignItems: "center" }}>
-                  <span style={{ background: area.color, color: "#fff", textAlign: "center", padding: "6px 12px", borderRadius: "6px", fontWeight: 700, fontSize: "13px", fontFamily: "var(--font-en)", letterSpacing: "0.04em" }}>{area.name}</span>
+                  <span style={{ background: area.color, color: "#fff", textAlign: "center", padding: "6px 12px", borderRadius: 0, fontWeight: 700, fontSize: "13px", fontFamily: "var(--font-en)", letterSpacing: "0.04em" }}>{area.name}</span>
                   <span style={{ fontSize: "13.5px", color: "var(--color-text-soft)" }}>{area.desc}</span>
                   <span style={{ fontFamily: "var(--font-en)", fontWeight: 700, color: "var(--color-primary-dark)", textAlign: "right", fontSize: "16px" }}>{area.fee}</span>
                 </div>
@@ -490,7 +491,7 @@ export default async function HomePage() {
                 {/* カード */}
                 <div style={{
                   flex: 1, background: "#fff",
-                  border: "1px solid var(--color-border)", borderRadius: "var(--radius-lg)",
+                  border: "1px solid var(--color-border)", borderRadius: 0,
                   padding: "36px 24px 28px", margin: "0 8px",
                   borderTop: `4px solid ${step.color[0]}`,
                   boxShadow: "0 2px 12px rgba(28,60,120,0.06)",
@@ -500,7 +501,7 @@ export default async function HomePage() {
                     display: "inline-flex", alignItems: "center", justifyContent: "center",
                     width: "56px", height: "56px",
                     background: `linear-gradient(135deg, ${step.color[0]}, ${step.color[1]})`,
-                    borderRadius: "16px", marginBottom: "20px",
+                    borderRadius: 0, marginBottom: "20px",
                     color: "#fff", boxShadow: `0 6px 16px ${step.color[0]}44`,
                   }}>
                     {step.icon}
@@ -519,7 +520,7 @@ export default async function HomePage() {
                     transform: "translateY(-50%)",
                     width: "24px", height: "24px",
                     background: "#fff", border: "1px solid var(--color-border)",
-                    borderRadius: "50%", display: "flex", alignItems: "center", justifyContent: "center",
+                    borderRadius: 0, display: "flex", alignItems: "center", justifyContent: "center",
                     color: "var(--color-primary)", zIndex: 2,
                     boxShadow: "0 2px 6px rgba(28,60,120,0.1)",
                   }}>
@@ -534,20 +535,20 @@ export default async function HomePage() {
           <div style={{
             marginTop: "40px",
             background: "linear-gradient(135deg, #1e3a6f 0%, #2c5fb8 100%)",
-            borderRadius: "var(--radius-lg)", padding: "28px 36px",
+            borderRadius: 0, padding: "28px 36px",
             display: "grid", gridTemplateColumns: "auto 1fr auto", gap: "24px", alignItems: "center",
             position: "relative", overflow: "hidden",
           }} className="ship-banner">
             <div aria-hidden="true" style={{ position: "absolute", right: "-60px", top: "-60px", width: "200px", height: "200px", background: "radial-gradient(closest-side, rgba(255,255,255,0.08), transparent)", borderRadius: "50%", pointerEvents: "none" }} />
-            <div style={{ width: "56px", height: "56px", background: "rgba(255,255,255,0.15)", borderRadius: "14px", display: "flex", alignItems: "center", justifyContent: "center", color: "#fff", flexShrink: 0 }}>
-              <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2"><rect x="2" y="6" width="20" height="14" rx="2"/><path d="M2 10h20"/><path d="M9 16h2"/></svg>
+            <div style={{ width: "56px", height: "56px", background: "rgba(255,255,255,0.15)", borderRadius: 0, display: "flex", alignItems: "center", justifyContent: "center", color: "#fff", flexShrink: 0 }}>
+              <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2"><rect x="2" y="6" width="20" height="14"/><path d="M2 10h20"/><path d="M9 16h2"/></svg>
             </div>
             <div>
               <h3 style={{ fontSize: "18px", marginBottom: "4px", color: "#fff" }}>郵送修理の送付先</h3>
               <p style={{ fontWeight: 600, color: "rgba(255,255,255,0.9)", fontSize: "13.5px", margin: 0 }}>〒651-2113 兵庫県神戸市西区伊川谷町有瀬846-10 ギャラリエ1F BULLCOM 宛</p>
               <p style={{ marginTop: "4px", fontSize: "13px", color: "rgba(255,255,255,0.7)" }}>TEL: 078-912-2656　送料は元払いでお送りください。着払い不可。</p>
             </div>
-            <Link href="/contact" style={{ background: "rgba(255,255,255,0.15)", border: "1.5px solid rgba(255,255,255,0.4)", color: "#fff", padding: "10px 20px", borderRadius: "var(--radius)", fontWeight: 600, fontSize: "14px", flexShrink: 0, whiteSpace: "nowrap" }}>
+            <Link href="/contact" style={{ background: "rgba(255,255,255,0.15)", border: "1.5px solid rgba(255,255,255,0.4)", color: "#fff", padding: "10px 20px", borderRadius: 0, fontWeight: 600, fontSize: "14px", flexShrink: 0, whiteSpace: "nowrap" }}>
               郵送修理の申し込み
             </Link>
           </div>
@@ -558,7 +559,7 @@ export default async function HomePage() {
       {/* ===== LINE BANNER ===== */}
       <section className="tight bg-soft">
         <div className="container">
-          <div style={{ background: "radial-gradient(circle at 90% 90%, rgba(255,255,255,0.18), transparent 40%), linear-gradient(135deg, #06c755 0%, #02a347 100%)", color: "#fff", borderRadius: "var(--radius-lg)", padding: "56px 56px", display: "grid", gridTemplateColumns: "1fr auto", alignItems: "center", gap: "32px", position: "relative", overflow: "hidden" }} className="line-inner">
+          <div style={{ background: "radial-gradient(circle at 90% 90%, rgba(255,255,255,0.18), transparent 40%), linear-gradient(135deg, #06c755 0%, #02a347 100%)", color: "#fff", borderRadius: 0, padding: "56px 56px", display: "grid", gridTemplateColumns: "1fr auto", alignItems: "center", gap: "32px", position: "relative", overflow: "hidden" }} className="line-inner">
             <div>
               <h3 style={{ fontSize: "28px", color: "#fff", marginBottom: "10px" }}>LINEで気軽に相談できます。</h3>
               <p style={{ color: "rgba(255,255,255,0.92)", margin: 0, lineHeight: 1.8 }}>
@@ -571,8 +572,8 @@ export default async function HomePage() {
                 </a>
               </div>
             </div>
-            <div style={{ width: "140px", height: "140px", background: "#fff", borderRadius: "12px", display: "flex", alignItems: "center", justifyContent: "center", padding: "8px" }}>
-              <img src="/line-qr.png" alt="LINE QRコード" width={124} height={124} style={{ borderRadius: "6px" }} />
+            <div style={{ width: "140px", height: "140px", background: "#fff", borderRadius: 0, display: "flex", alignItems: "center", justifyContent: "center", padding: "8px" }}>
+              <img src="/line-qr.png" alt="LINE QRコード" width={124} height={124} style={{ borderRadius: 0 }} />
             </div>
           </div>
         </div>
@@ -602,8 +603,8 @@ export default async function HomePage() {
 
               <div style={{ display: "flex", flexDirection: "column", gap: "16px" }}>
                 {/* 電話 */}
-                <a href="tel:0789122656" data-tel-loc="top-cta" style={{ display: "flex", alignItems: "center", gap: "16px", background: "rgba(255,255,255,0.1)", border: "1px solid rgba(255,255,255,0.2)", borderRadius: "var(--radius-lg)", padding: "20px 24px", textDecoration: "none", transition: "background 0.15s" }}>
-                  <div style={{ width: "48px", height: "48px", background: "rgba(255,255,255,0.15)", borderRadius: "12px", display: "flex", alignItems: "center", justifyContent: "center", color: "#fff", flexShrink: 0 }}>
+                <a href="tel:0789122656" data-tel-loc="top-cta" style={{ display: "flex", alignItems: "center", gap: "16px", background: "rgba(255,255,255,0.1)", border: "1px solid rgba(255,255,255,0.2)", borderRadius: 0, padding: "20px 24px", textDecoration: "none", transition: "background 0.15s" }}>
+                  <div style={{ width: "48px", height: "48px", background: "rgba(255,255,255,0.15)", borderRadius: 0, display: "flex", alignItems: "center", justifyContent: "center", color: "#fff", flexShrink: 0 }}>
                     <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
                   </div>
                   <div>
@@ -613,8 +614,8 @@ export default async function HomePage() {
                   </div>
                 </a>
                 {/* LINE */}
-                <a href="https://lin.ee/vX5z2Xf" target="_blank" rel="noopener noreferrer" style={{ display: "flex", alignItems: "center", gap: "16px", background: "rgba(6,199,85,0.25)", border: "1px solid rgba(6,199,85,0.4)", borderRadius: "var(--radius-lg)", padding: "20px 24px", textDecoration: "none" }}>
-                  <div style={{ width: "48px", height: "48px", background: "#06c755", borderRadius: "12px", display: "flex", alignItems: "center", justifyContent: "center", color: "#fff", flexShrink: 0 }}>
+                <a href="https://lin.ee/vX5z2Xf" target="_blank" rel="noopener noreferrer" style={{ display: "flex", alignItems: "center", gap: "16px", background: "rgba(6,199,85,0.25)", border: "1px solid rgba(6,199,85,0.4)", borderRadius: 0, padding: "20px 24px", textDecoration: "none" }}>
+                  <div style={{ width: "48px", height: "48px", background: "#06c755", borderRadius: 0, display: "flex", alignItems: "center", justifyContent: "center", color: "#fff", flexShrink: 0 }}>
                     <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C6.5 2 2 5.6 2 10c0 2.8 1.8 5.3 4.6 6.7-.1.6-.6 2.4-.7 2.7-.1.4.2.4.4.3.2-.1 2.6-1.8 3.7-2.5.7.1 1.3.1 2 .1 5.5 0 10-3.6 10-8.3S17.5 2 12 2z"/></svg>
                   </div>
                   <div>
@@ -648,13 +649,13 @@ export default async function HomePage() {
                 お客様からよくいただくご質問をまとめました。解決しない場合はお気軽にご連絡ください。
               </p>
               {/* CTAカード */}
-              <div style={{ background: "linear-gradient(135deg, #1e3a6f, #2c5fb8)", borderRadius: "var(--radius-lg)", padding: "24px", color: "#fff" }}>
+              <div style={{ background: "linear-gradient(135deg, #1e3a6f, #2c5fb8)", borderRadius: 0, padding: "24px", color: "#fff" }}>
                 <p style={{ fontSize: "14px", color: "rgba(255,255,255,0.85)", marginBottom: "16px", lineHeight: 1.7 }}>
                   解決しないことがあれば、お気軽にご相談ください。
                 </p>
                 <div style={{ display: "flex", flexDirection: "column", gap: "10px" }}>
                   <a href="https://lin.ee/vX5z2Xf" target="_blank" rel="noopener noreferrer" className="btn btn-line" style={{ justifyContent: "center", fontSize: "14px", padding: "12px 16px" }}>LINEで相談</a>
-                  <Link href="/contact" style={{ display: "flex", alignItems: "center", justifyContent: "center", background: "rgba(255,255,255,0.15)", border: "1px solid rgba(255,255,255,0.3)", color: "#fff", padding: "12px 16px", borderRadius: "var(--radius)", fontWeight: 600, fontSize: "14px", textDecoration: "none" }}>お問い合わせ</Link>
+                  <Link href="/contact" style={{ display: "flex", alignItems: "center", justifyContent: "center", background: "rgba(255,255,255,0.15)", border: "1px solid rgba(255,255,255,0.3)", color: "#fff", padding: "12px 16px", borderRadius: 0, fontWeight: 600, fontSize: "14px", textDecoration: "none" }}>お問い合わせ</Link>
                 </div>
               </div>
             </div>
@@ -669,9 +670,9 @@ export default async function HomePage() {
                   { q: "出張費用はいくらかかりますか？", a: "神戸市（全9区）と明石市は出張エリアAで、どこでも一律¥5,500です。そのほかの地域はエリアにより異なりますので、出張エリアのご案内をご確認ください。" },
                   { q: "着払いで送ってもいいですか？", a: "基本的に不可です。必ず元払いでお送りください。内容によっては可能な場合もありますので、事前にご相談ください。" },
                 ].map((item, i) => (
-                  <details key={item.q} style={{ background: "#fff", borderRadius: "var(--radius-lg)", overflow: "hidden", boxShadow: "0 2px 8px rgba(28,60,120,0.06)", border: "1px solid var(--color-border)" }}>
+                  <details key={item.q} style={{ background: "#fff", borderRadius: 0, overflow: "hidden", boxShadow: "0 2px 8px rgba(28,60,120,0.06)", border: "1px solid var(--color-border)" }}>
                     <summary style={{ listStyle: "none", padding: "20px 24px", cursor: "pointer", display: "flex", alignItems: "center", gap: "16px", fontWeight: 600, fontSize: "15px" }}>
-                      <span style={{ flexShrink: 0, width: "32px", height: "32px", background: `hsl(${220 + i * 15}, 70%, 50%)`, color: "#fff", borderRadius: "8px", display: "flex", alignItems: "center", justifyContent: "center", fontFamily: "var(--font-en)", fontWeight: 800, fontSize: "14px" }}>Q</span>
+                      <span style={{ flexShrink: 0, width: "32px", height: "32px", background: `hsl(${220 + i * 15}, 70%, 50%)`, color: "#fff", borderRadius: 0, display: "flex", alignItems: "center", justifyContent: "center", fontFamily: "var(--font-en)", fontWeight: 800, fontSize: "14px" }}>Q</span>
                       {item.q}
                       <svg style={{ marginLeft: "auto", color: "var(--color-text-muted)", flexShrink: 0 }} width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2"><polyline points="6 9 12 15 18 9"/></svg>
                     </summary>

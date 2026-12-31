@@ -133,7 +133,7 @@ export default async function BlogPostPage({ params }: Props) {
           {/* カテゴリ・日付 */}
           <div style={{ display: "flex", gap: "12px", alignItems: "center", marginBottom: "16px" }}>
             {blog.category && (
-              <span style={{ background: color, color: "#fff", padding: "5px 14px", borderRadius: "999px", fontSize: "13px", fontWeight: 700 }}>{blog.category.name}</span>
+              <span style={{ background: color, color: "#fff", padding: "5px 14px", borderRadius: 0, fontSize: "13px", fontWeight: 700 }}>{blog.category.name}</span>
             )}
             <span style={{ fontSize: "13px", color: "rgba(255,255,255,0.65)", fontFamily: "var(--font-en)" }}>{formatDate(blog.publishedAt ?? blog.createdAt)}</span>
           </div>
@@ -151,7 +151,7 @@ export default async function BlogPostPage({ params }: Props) {
             <article>
               {/* アイキャッチ */}
               {blog.eyecatch && (
-                <div style={{ borderRadius: "var(--radius-lg)", overflow: "hidden", marginBottom: "40px", aspectRatio: "16/9", position: "relative" }}>
+                <div style={{ borderRadius: 0, overflow: "hidden", marginBottom: "40px", aspectRatio: "16/9", position: "relative" }}>
                   <Image src={blog.eyecatch.url} alt={blog.title} fill style={{ objectFit: "cover" }} />
                 </div>
               )}
@@ -160,7 +160,7 @@ export default async function BlogPostPage({ params }: Props) {
               <div
                 className="blog-content"
                 dangerouslySetInnerHTML={{ __html: insertMidCta(fixBlogContent(blog.content)) }}
-                style={{ background: "#fff", borderRadius: "var(--radius-lg)", padding: "40px", border: "1px solid var(--color-border)", boxShadow: "0 2px 8px rgba(28,60,120,0.04)" }}
+                style={{ background: "#fff", borderRadius: 0, padding: "40px", border: "1px solid var(--color-border)", boxShadow: "0 2px 8px rgba(28,60,120,0.04)" }}
               />
 
               {/* 問い合わせ導線（スマホではサイドバーが一覧へ戻るより下になるため本文直後にも置く） */}
@@ -177,10 +177,10 @@ export default async function BlogPostPage({ params }: Props) {
 
             {/* サイドバー */}
             <aside style={{ position: "sticky", top: "100px", display: "flex", flexDirection: "column", gap: "20px" }}>
-              <div style={{ background: "linear-gradient(135deg, #1e3a6f, #2c5fb8)", borderRadius: "var(--radius-lg)", padding: "24px 20px" }}>
+              <div style={{ background: "linear-gradient(135deg, #1e3a6f, #2c5fb8)", borderRadius: 0, padding: "24px 20px" }}>
                 <p style={{ fontSize: "14px", color: "rgba(255,255,255,0.85)", marginBottom: "16px", lineHeight: 1.7 }}>パソコンでお困りですか？<br />気軽にご相談ください。</p>
                 <a href="https://lin.ee/vX5z2Xf" target="_blank" rel="noopener noreferrer" className="btn btn-line" style={{ width: "100%", justifyContent: "center", fontSize: "14px", padding: "12px" }}>LINEで相談</a>
-                <Link href="/contact" style={{ display: "flex", alignItems: "center", justifyContent: "center", marginTop: "8px", background: "rgba(255,255,255,0.12)", border: "1px solid rgba(255,255,255,0.25)", color: "#fff", padding: "11px", borderRadius: "var(--radius)", fontWeight: 600, fontSize: "13px", textDecoration: "none" }}>お問い合わせ</Link>
+                <Link href="/contact" style={{ display: "flex", alignItems: "center", justifyContent: "center", marginTop: "8px", background: "rgba(255,255,255,0.12)", border: "1px solid rgba(255,255,255,0.25)", color: "#fff", padding: "11px", borderRadius: 0, fontWeight: 600, fontSize: "13px", textDecoration: "none" }}>お問い合わせ</Link>
               </div>
             </aside>
           </div>
@@ -192,22 +192,22 @@ export default async function BlogPostPage({ params }: Props) {
         .blog-content h3 { font-size: 18px; margin: 24px 0 12px; }
         .blog-content p { margin: 0 0 16px; line-height: 1.9; color: var(--color-text-soft); }
         .blog-content ul, .blog-content ol { padding-left: 24px; margin: 0 0 16px; line-height: 2; color: var(--color-text-soft); }
-        .blog-content img { border-radius: var(--radius); max-width: 100%; height: auto; margin: 24px 0; }
+        .blog-content img { border-radius: 0; max-width: 100%; height: auto; margin: 24px 0; }
         .blog-content a { color: var(--color-primary); }
         .blog-content strong { color: var(--color-text); }
-        .blog-content code { background: var(--color-bg-tint); padding: 2px 6px; border-radius: 4px; font-size: 14px; font-family: monospace; }
+        .blog-content code { background: var(--color-bg-tint); padding: 2px 6px; border-radius: 0; font-size: 14px; font-family: monospace; }
         .blog-content .table-wrap { overflow-x: auto; margin: 0 0 20px; }
         .blog-content table { width: 100%; border-collapse: collapse; font-size: 15px; line-height: 1.7; }
         .blog-content th, .blog-content td { border: 1px solid var(--color-border); padding: 10px 14px; text-align: left; vertical-align: top; color: var(--color-text-soft); min-width: 6em; }
         .blog-content th { background: var(--color-bg-tint); color: var(--color-text); font-weight: 700; }
         .blog-content th p, .blog-content td p { margin: 0; line-height: 1.7; }
         @media (max-width: 600px) { .blog-content th, .blog-content td { padding: 8px 10px; font-size: 14px; min-width: 5em; } }
-        .blog-content blockquote { border-left: 4px solid var(--color-primary-light); padding: 12px 20px; margin: 16px 0; background: var(--color-bg-soft); border-radius: 0 var(--radius) var(--radius) 0; color: var(--color-text-soft); }
-        .blog-content .blog-mid-cta { margin: 32px 0; padding: 20px 22px; border: 2px solid var(--color-primary-light); border-radius: var(--radius-lg); background: var(--color-bg-soft); }
+        .blog-content blockquote { border-left: 4px solid var(--color-primary-light); padding: 12px 20px; margin: 16px 0; background: var(--color-bg-soft); border-radius: 0; color: var(--color-text-soft); }
+        .blog-content .blog-mid-cta { margin: 32px 0; padding: 20px 22px; border: 2px solid var(--color-primary-light); border-radius: 0; background: var(--color-bg-soft); }
         .blog-content .blog-mid-cta__lead { margin: 0 0 4px; color: var(--color-text); font-weight: 700; font-size: 16px; line-height: 1.6; }
         .blog-content .blog-mid-cta__note { margin: 0 0 14px; font-size: 13px; line-height: 1.6; color: var(--color-text-soft); }
         .blog-content .blog-mid-cta__actions { display: flex; flex-wrap: wrap; gap: 10px; }
-        .blog-content .blog-mid-cta__btn { display: inline-flex; align-items: center; justify-content: center; padding: 11px 18px; border-radius: var(--radius); font-weight: 700; font-size: 15px; text-decoration: none; color: #fff; }
+        .blog-content .blog-mid-cta__btn { display: inline-flex; align-items: center; justify-content: center; padding: 11px 18px; border-radius: 0; font-weight: 700; font-size: 15px; text-decoration: none; color: #fff; }
         .blog-content .blog-mid-cta__btn--tel { background: var(--color-primary); }
         .blog-content .blog-mid-cta__btn--line { background: #06c755; }
         .blog-content .blog-mid-cta__btn--form { background: #fff; color: var(--color-primary); border: 1px solid var(--color-primary); }

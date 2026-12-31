@@ -124,7 +124,7 @@ export default function Header() {
                 fontWeight: link.accent ? 700 : 500,
                 fontSize: "14.5px",
                 whiteSpace: "nowrap",
-                borderRadius: "999px",
+                borderRadius: 0,
                 transition: "background 0.15s, color 0.15s",
               }}
               onMouseEnter={e => {
@@ -218,7 +218,7 @@ export default function Header() {
         .nav-dropdown { position: relative; }
         .nav-dropdown__button {
           display: inline-flex; align-items: center; gap: 5px;
-          padding: 10px 7px; border: none; border-radius: 999px;
+          padding: 10px 7px; border: none; border-radius: 0;
           background: transparent; color: var(--color-text);
           font: inherit; font-size: 14.5px; font-weight: 500;
           white-space: nowrap; cursor: pointer;
@@ -231,11 +231,11 @@ export default function Header() {
         .nav-dropdown__panel { position: absolute; top: 100%; left: 0; padding-top: 8px; z-index: 101; }
         .nav-dropdown__list {
           background: #fff; border: 1px solid var(--color-border);
-          border-radius: 12px; padding: 6px;
+          border-radius: 0; padding: 6px;
           box-shadow: 0 10px 28px rgba(28,60,120,0.14);
         }
         .nav-dropdown__list a {
-          display: block; padding: 11px 14px; border-radius: 8px;
+          display: block; padding: 11px 14px; border-radius: 0;
           color: var(--color-text); font-size: 14.5px; font-weight: 500; white-space: nowrap;
         }
         .nav-dropdown__list a:hover, .nav-dropdown__list a:focus-visible {

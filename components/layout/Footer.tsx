@@ -114,7 +114,7 @@ export default function Footer() {
         .footer-social { display: flex; gap: 12px; margin-top: 16px; }
         .footer-social a {
           width: 36px; height: 36px;
-          border-radius: 50%;
+          border-radius: 0;
           display: inline-flex; align-items: center; justify-content: center;
           background: #1a2a47;
           transition: background 0.15s;

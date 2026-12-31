@@ -66,7 +66,7 @@ export default function ContactForm() {
     padding: "12px 16px",
     background: "rgba(255,255,255,0.1)",
     border: "1.5px solid rgba(255,255,255,0.2)",
-    borderRadius: "var(--radius)",
+    borderRadius: 0,
     color: "#fff",
     fontSize: "15px",
     outline: "none",
@@ -82,7 +82,7 @@ export default function ContactForm() {
   };
 
   return (
-    <div style={{ background: "rgba(255,255,255,0.06)", border: "1px solid rgba(255,255,255,0.12)", borderRadius: "var(--radius-lg)", padding: "36px" }}>
+    <div style={{ background: "rgba(255,255,255,0.06)", border: "1px solid rgba(255,255,255,0.12)", borderRadius: 0, padding: "36px" }}>
       {status === "success" ? (
         <div style={{ textAlign: "center", padding: "40px 0" }}>
           <div style={{ fontSize: "48px", marginBottom: "16px" }}>✅</div>
@@ -158,7 +158,7 @@ export default function ContactForm() {
               padding: "15px",
               background: status === "sending" ? "rgba(255,255,255,0.3)" : "linear-gradient(135deg, #f5820a, #c96200)",
               border: "none",
-              borderRadius: "var(--radius)",
+              borderRadius: 0,
               color: "#fff",
               fontSize: "16px",
               fontWeight: 700,

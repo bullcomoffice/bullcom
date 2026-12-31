@@ -61,7 +61,7 @@ export default function RepairAppPrivacyPage() {
 
       <section style={{ background: "var(--color-bg-soft)" }}>
         <div className="container" style={{ maxWidth: "820px" }}>
-          <div style={{ background: "linear-gradient(135deg, #1e3a6f, #2c5fb8)", borderRadius: "var(--radius-lg)", padding: "28px 32px", marginBottom: "24px", color: "#fff" }}>
+          <div style={{ background: "linear-gradient(135deg, #1e3a6f, #2c5fb8)", borderRadius: 0, padding: "28px 32px", marginBottom: "24px", color: "#fff" }}>
             <p style={{ fontFamily: "var(--font-en)", fontSize: "12px", fontWeight: 700, letterSpacing: "0.15em", color: "rgba(255,255,255,0.6)", marginBottom: "10px" }}>INTRODUCTION</p>
             <p style={{ margin: 0, color: "rgba(255,255,255,0.9)", lineHeight: 1.9, fontSize: "14.5px" }}>
               パソコン修理・設定 BULLCOM（以下「当店」）は、iPhone アプリ「BULLCOM Repair」（以下「本アプリ」）での情報の取り扱いを次のとおり定めます。本アプリは、当店のスタッフがパソコンや周辺機器の修理・点検を行うための業務用アプリです。
@@ -71,9 +71,9 @@ export default function RepairAppPrivacyPage() {
 
           <div style={{ display: "flex", flexDirection: "column", gap: "16px" }}>
             {sections.map((sec) => (
-              <div key={sec.id} id={sec.id} style={{ background: "#fff", borderRadius: "var(--radius-lg)", overflow: "hidden", border: "1px solid var(--color-border)", boxShadow: "0 2px 6px rgba(28,60,120,0.04)" }}>
+              <div key={sec.id} id={sec.id} style={{ background: "#fff", borderRadius: 0, overflow: "hidden", border: "1px solid var(--color-border)", boxShadow: "0 2px 6px rgba(28,60,120,0.04)" }}>
                 <div style={{ display: "flex", alignItems: "center", gap: "14px", padding: "18px 24px", borderBottom: "1px solid var(--color-border)", background: `${sec.color}08` }}>
-                  <span style={{ flexShrink: 0, width: "36px", height: "36px", background: sec.color, borderRadius: "10px", display: "flex", alignItems: "center", justifyContent: "center", color: "#fff", fontFamily: "var(--font-en)", fontWeight: 800, fontSize: "13px", boxShadow: `0 4px 10px ${sec.color}44` }}>{sec.num}</span>
+                  <span style={{ flexShrink: 0, width: "36px", height: "36px", background: sec.color, borderRadius: 0, display: "flex", alignItems: "center", justifyContent: "center", color: "#fff", fontFamily: "var(--font-en)", fontWeight: 800, fontSize: "13px", boxShadow: `0 4px 10px ${sec.color}44` }}>{sec.num}</span>
                   <h2 style={{ fontSize: "16px", margin: 0, color: "var(--color-text)" }}>{sec.title}</h2>
                 </div>
                 <div style={{ padding: "20px 24px" }}>
@@ -89,7 +89,7 @@ export default function RepairAppPrivacyPage() {
                     </ul>
                   )}
                   {"contact" in sec && sec.contact && (
-                    <div style={{ marginTop: "16px", padding: "20px 24px", background: "var(--color-bg-soft)", borderRadius: "var(--radius)", border: "1px solid var(--color-border)", fontSize: "14.5px", lineHeight: 1.9 }}>
+                    <div style={{ marginTop: "16px", padding: "20px 24px", background: "var(--color-bg-soft)", borderRadius: 0, border: "1px solid var(--color-border)", fontSize: "14.5px", lineHeight: 1.9 }}>
                       <strong style={{ display: "block", marginBottom: "8px", color: "var(--color-text)" }}>パソコン修理・設定 BULLCOM</strong>
                       〒651-2113 兵庫県神戸市西区伊川谷町有瀬846-10 ギャラリエ1F<br />
                       TEL: <a href="tel:0789122656" style={{ color: "var(--color-primary)", fontWeight: 600 }}>078-912-2656</a><br />

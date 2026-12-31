@@ -21,7 +21,7 @@ export const metadata: Metadata = {
 
 const SectionHeader = ({ num, color, title, lead }: { num: string, color: string, title: string, lead?: string }) => (
   <div style={{ marginBottom: "28px", display: "flex", gap: "20px", alignItems: "flex-start" }}>
-    <div style={{ flexShrink: 0, width: "52px", height: "52px", background: color, borderRadius: "14px", display: "flex", alignItems: "center", justifyContent: "center", color: "#fff", fontFamily: "var(--font-en)", fontWeight: 900, fontSize: "16px", boxShadow: `0 6px 16px ${color}44` }}>{num}</div>
+    <div style={{ flexShrink: 0, width: "52px", height: "52px", background: color, borderRadius: 0, display: "flex", alignItems: "center", justifyContent: "center", color: "#fff", fontFamily: "var(--font-en)", fontWeight: 900, fontSize: "16px", boxShadow: `0 6px 16px ${color}44` }}>{num}</div>
     <div>
       <h2 style={{ fontSize: "22px", marginBottom: lead ? "4px" : 0 }}>{title}</h2>
       {lead && <p style={{ color: "var(--color-text-soft)", fontSize: "14px", margin: 0 }} dangerouslySetInnerHTML={{ __html: lead }} />}
@@ -40,12 +40,12 @@ export default function PricePage() {
           {/* ===== FREE HERO ===== */}
           <div style={{
             background: "linear-gradient(135deg, #1e3a6f 0%, #2c5fb8 100%)",
-            borderRadius: "var(--radius-lg)", padding: "40px 48px",
+            borderRadius: 0, padding: "40px 48px",
             marginBottom: "48px", position: "relative", overflow: "hidden",
             display: "grid", gridTemplateColumns: "auto 1fr auto", gap: "32px", alignItems: "center",
           }} className="free-hero">
             <div aria-hidden="true" style={{ position: "absolute", right: "-60px", top: "-60px", width: "280px", height: "280px", background: "radial-gradient(closest-side, rgba(255,255,255,0.08), transparent)", borderRadius: "50%", pointerEvents: "none" }} />
-            <div style={{ width: "88px", height: "88px", background: "linear-gradient(135deg, #ffce47, #f7a811)", borderRadius: "50%", display: "flex", alignItems: "center", justifyContent: "center", color: "#fff", fontFamily: "var(--font-en)", fontWeight: 900, fontSize: "22px", boxShadow: "0 12px 28px rgba(247,168,17,0.45)", flexShrink: 0 }}>FREE</div>
+            <div style={{ width: "88px", height: "88px", background: "linear-gradient(135deg, #ffce47, #f7a811)", borderRadius: 0, display: "flex", alignItems: "center", justifyContent: "center", color: "#fff", fontFamily: "var(--font-en)", fontWeight: 900, fontSize: "22px", boxShadow: "0 12px 28px rgba(247,168,17,0.45)", flexShrink: 0 }}>FREE</div>
             <div>
               <h2 style={{ fontSize: "26px", color: "#fff", marginBottom: "8px" }}>持ち込み診断料は<span style={{ color: "#fcd34d" }}>無料</span>！</h2>
               <p style={{ color: "rgba(255,255,255,0.8)", margin: 0, fontSize: "15px", lineHeight: 1.8 }}>
@@ -53,13 +53,13 @@ export default function PricePage() {
                 修理が不要だったときも料金はかかりません。お気軽にご相談ください。
               </p>
             </div>
-            <Link href="/contact" style={{ background: "rgba(255,255,255,0.15)", border: "1.5px solid rgba(255,255,255,0.4)", color: "#fff", padding: "14px 24px", borderRadius: "var(--radius)", fontWeight: 700, fontSize: "15px", flexShrink: 0, whiteSpace: "nowrap", textDecoration: "none" }}>
+            <Link href="/contact" style={{ background: "rgba(255,255,255,0.15)", border: "1.5px solid rgba(255,255,255,0.4)", color: "#fff", padding: "14px 24px", borderRadius: 0, fontWeight: 700, fontSize: "15px", flexShrink: 0, whiteSpace: "nowrap", textDecoration: "none" }}>
               未店予約をする
             </Link>
           </div>
 
           {/* ===== 01 基本料金 ===== */}
-          <div style={{ background: "#fff", borderRadius: "var(--radius-lg)", padding: "40px", marginBottom: "24px", border: "1px solid var(--color-border)", boxShadow: "0 2px 8px rgba(28,60,120,0.04)" }}>
+          <div style={{ background: "#fff", borderRadius: 0, padding: "40px", marginBottom: "24px", border: "1px solid var(--color-border)", boxShadow: "0 2px 8px rgba(28,60,120,0.04)" }}>
             <SectionHeader num="01" color="#3a73d1" title="基本料金" lead="作業の入口となる基本料金です。" />
             <div style={{ display: "grid", gridTemplateColumns: "repeat(3, 1fr)", gap: "16px" }} className="basic-grid">
               {[
@@ -67,10 +67,10 @@ export default function PricePage() {
                 { label: "出張診断・対応", price: "¥5,500〜", note: "エリアにより変動", desc: "ご自宅・オフィスへお伺いし現地で対応します", color: "#3a73d1", badge: null },
                 { label: "郵送修理", price: "お見積り", note: "送料元払い", desc: "全国対応。お見積り後に作業を実施します", color: "#2db87a", badge: null },
               ].map((item) => (
-                <div key={item.label} style={{ background: "var(--color-bg-soft)", borderRadius: "var(--radius-lg)", padding: "28px 24px", position: "relative", overflow: "hidden", border: `1.5px solid ${item.color}22` }}>
+                <div key={item.label} style={{ background: "var(--color-bg-soft)", borderRadius: 0, padding: "28px 24px", position: "relative", overflow: "hidden", border: `1.5px solid ${item.color}22` }}>
                   <div style={{ position: "absolute", top: 0, left: 0, right: 0, height: "4px", background: item.color }} />
                   {item.badge && (
-                    <span style={{ position: "absolute", top: "16px", right: "16px", background: "linear-gradient(135deg, #ffce47, #f7a811)", color: "#7a4700", fontFamily: "var(--font-en)", fontWeight: 800, fontSize: "11px", padding: "3px 10px", borderRadius: "999px" }}>{item.badge}</span>
+                    <span style={{ position: "absolute", top: "16px", right: "16px", background: "linear-gradient(135deg, #ffce47, #f7a811)", color: "#7a4700", fontFamily: "var(--font-en)", fontWeight: 800, fontSize: "11px", padding: "3px 10px", borderRadius: 0 }}>{item.badge}</span>
                   )}
                   <p style={{ fontFamily: "var(--font-en)", fontSize: "11px", fontWeight: 700, color: item.color, letterSpacing: "0.1em", margin: "0 0 8px" }}>{item.note.toUpperCase()}</p>
                   <h3 style={{ fontSize: "16px", marginBottom: "8px" }}>{item.label}</h3>
@@ -82,18 +82,18 @@ export default function PricePage() {
           </div>
 
           {/* ===== 02 主要サービス料金 ===== */}
-          <div style={{ background: "var(--color-bg-soft)", borderRadius: "var(--radius-lg)", padding: "40px", marginBottom: "24px", border: "1px solid var(--color-border)" }}>
+          <div style={{ background: "var(--color-bg-soft)", borderRadius: 0, padding: "40px", marginBottom: "24px", border: "1px solid var(--color-border)" }}>
             <SectionHeader num="02" color="#2db87a" title="主要サービス料金" lead={`代表的なサービスの料金です。詳細は<a href="/services" style="color:var(--color-primary)">サービス一覧</a>をご覧ください。`} />
             <div style={{ display: "flex", flexDirection: "column", gap: "16px" }}>
               {[
                 {
                   category: "パソコン設定・リカバリー", color: "#2db87a",
-                  icon: <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2"><rect x="2" y="3" width="20" height="14" rx="2"/><line x1="8" y1="21" x2="16" y2="21"/></svg>,
+                  icon: <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2"><rect x="2" y="3" width="20" height="14"/><line x1="8" y1="21" x2="16" y2="21"/></svg>,
                   items: [["新規パソコン設定A", "¥11,000"], ["新規パソコン設定B", "¥16,500"], ["リカバリーパックA", "¥16,500"], ["リカバリーパックB", "¥22,000"]],
                 },
                 {
                   category: "部品交換", color: "#f5820a",
-                  icon: <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2"><rect x="4" y="3" width="16" height="18" rx="2"/><path d="M8 7h8"/><path d="M8 11h8"/><circle cx="12" cy="16.5" r="1"/></svg>,
+                  icon: <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2"><rect x="4" y="3" width="16" height="18"/><path d="M8 7h8"/><path d="M8 11h8"/><circle cx="12" cy="16.5" r="1"/></svg>,
                   items: [["SSD交換（500GB・データ移行込み）", "¥33,000〜"]],
                 },
                 {
@@ -108,13 +108,13 @@ export default function PricePage() {
                 },
                 {
                   category: "サポート契約", color: "#6366f1",
-                  icon: <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="M9 9h6v6H9z"/></svg>,
+                  icon: <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2"><rect x="3" y="3" width="18" height="18"/><path d="M9 9h6v6H9z"/></svg>,
                   items: [["リモートサポート（年間）", "¥11,000 / 年"]],
                 },
               ].map((cat) => (
-                <div key={cat.category} style={{ background: "#fff", borderRadius: "var(--radius-lg)", overflow: "hidden", border: "1px solid var(--color-border)" }}>
+                <div key={cat.category} style={{ background: "#fff", borderRadius: 0, overflow: "hidden", border: "1px solid var(--color-border)" }}>
                   <div style={{ display: "flex", alignItems: "center", gap: "10px", padding: "14px 20px", background: `${cat.color}10`, borderBottom: `2px solid ${cat.color}33` }}>
-                    <span style={{ width: "28px", height: "28px", background: cat.color, borderRadius: "8px", display: "flex", alignItems: "center", justifyContent: "center", color: "#fff", flexShrink: 0 }}>{cat.icon}</span>
+                    <span style={{ width: "28px", height: "28px", background: cat.color, borderRadius: 0, display: "flex", alignItems: "center", justifyContent: "center", color: "#fff", flexShrink: 0 }}>{cat.icon}</span>
                     <span style={{ fontWeight: 700, fontSize: "14px", color: cat.color }}>{cat.category}</span>
                   </div>
                   <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fill, minmax(240px, 1fr))" }}>
@@ -131,7 +131,7 @@ export default function PricePage() {
           </div>
 
           {/* ===== 03 出張エリア ===== */}
-          <div style={{ background: "#fff", borderRadius: "var(--radius-lg)", padding: "40px", marginBottom: "24px", border: "1px solid var(--color-border)", boxShadow: "0 2px 8px rgba(28,60,120,0.04)" }}>
+          <div style={{ background: "#fff", borderRadius: 0, padding: "40px", marginBottom: "24px", border: "1px solid var(--color-border)", boxShadow: "0 2px 8px rgba(28,60,120,0.04)" }}>
             <SectionHeader num="03" color="#f5820a" title="出張エリア・出張料金" lead="兵庫県・大阪府を中心に、京都府の一部まで対応しています。" />
             <div style={{ display: "grid", gridTemplateColumns: "repeat(3, 1fr)", gap: "16px", marginBottom: "16px" }} className="area-price-grid">
               {[
@@ -139,9 +139,9 @@ export default function PricePage() {
                 { label: "エリアB", color: "#3a73d1", shadow: "rgba(58,115,209,0.25)", price: "¥11,000", desc: "相生市・赤穂市・淡路市・大阪市全域・茨木市・高槻市 ほか" },
                 { label: "エリアC", color: "#f5820a", shadow: "rgba(245,130,10,0.25)", price: "¥16,500", desc: "養父市・朝来市・豊岡市・京都府亀岡市" },
               ].map((area) => (
-                <div key={area.label} style={{ background: "var(--color-bg-soft)", borderRadius: "var(--radius-lg)", padding: "24px", border: `1.5px solid ${area.color}33`, position: "relative", overflow: "hidden" }}>
+                <div key={area.label} style={{ background: "var(--color-bg-soft)", borderRadius: 0, padding: "24px", border: `1.5px solid ${area.color}33`, position: "relative", overflow: "hidden" }}>
                   <div style={{ position: "absolute", top: 0, left: 0, right: 0, height: "4px", background: area.color }} />
-                  <span style={{ display: "inline-block", background: area.color, color: "#fff", padding: "4px 14px", borderRadius: "999px", fontFamily: "var(--font-en)", fontWeight: 800, fontSize: "13px", marginBottom: "12px", boxShadow: `0 4px 10px ${area.shadow}` }}>{area.label}</span>
+                  <span style={{ display: "inline-block", background: area.color, color: "#fff", padding: "4px 14px", borderRadius: 0, fontFamily: "var(--font-en)", fontWeight: 800, fontSize: "13px", marginBottom: "12px", boxShadow: `0 4px 10px ${area.shadow}` }}>{area.label}</span>
                   <div style={{ fontFamily: "var(--font-en)", fontSize: "28px", fontWeight: 800, color: area.color, marginBottom: "10px", letterSpacing: "-0.02em" }}>{area.price}</div>
                   <p style={{ fontSize: "13px", color: "var(--color-text-soft)", margin: 0, lineHeight: 1.7 }}>{area.desc}</p>
                 </div>
@@ -158,10 +158,10 @@ export default function PricePage() {
           </div>
 
           {/* ===== 04 郵送送料 ===== */}
-          <div style={{ background: "var(--color-bg-soft)", borderRadius: "var(--radius-lg)", padding: "40px", marginBottom: "48px", border: "1px solid var(--color-border)" }}>
+          <div style={{ background: "var(--color-bg-soft)", borderRadius: 0, padding: "40px", marginBottom: "48px", border: "1px solid var(--color-border)" }}>
             <SectionHeader num="04" color="#9b59d4" title="郵送修理 送料目安" lead="片道・佐川急便（2024年10月現在）。往復送料はお客様負担となります。" />
             {/* 凡例 */}
-            <div style={{ display: "flex", gap: "20px", flexWrap: "wrap", marginBottom: "20px", padding: "14px 20px", background: "#fff", borderRadius: "var(--radius)", border: "1px solid var(--color-border)", fontSize: "13.5px", color: "var(--color-text-soft)" }}>
+            <div style={{ display: "flex", gap: "20px", flexWrap: "wrap", marginBottom: "20px", padding: "14px 20px", background: "#fff", borderRadius: 0, border: "1px solid var(--color-border)", fontSize: "13.5px", color: "var(--color-text-soft)" }}>
               <span style={{ fontWeight: 700, color: "var(--color-text)" }}>送料（片道）</span>
               <span>📦 ノートPC → <strong style={{ color: "var(--color-primary-dark)", fontFamily: "var(--font-en)" }}>100サイズ</strong></span>
               <span>🖥️ デスクトップPC → <strong style={{ color: "var(--color-primary-dark)", fontFamily: "var(--font-en)" }}>160サイズ</strong></span>
@@ -177,7 +177,7 @@ export default function PricePage() {
                 { group: "九州", color: "#f5820a", rows: [["北九州（福岡・佐賀・長崎・大分）", "¥1,630", "¥2,570"], ["南九州（熊本・宮崎・鹿児島）", "¥1,630", "¥2,570"]] },
                 { group: "沖縄", color: "#e84a5f", rows: [["沖縄（ゆうパック）", "¥2,160", "¥3,180"]] },
               ].map((grp) => (
-                <div key={grp.group} style={{ background: "#fff", borderRadius: "var(--radius-lg)", overflow: "hidden", border: "1px solid var(--color-border)" }}>
+                <div key={grp.group} style={{ background: "#fff", borderRadius: 0, overflow: "hidden", border: "1px solid var(--color-border)" }}>
                   <div style={{ padding: "10px 16px", background: `${grp.color}12`, borderBottom: `2px solid ${grp.color}33`, fontWeight: 700, fontSize: "13px", color: grp.color }}>{grp.group}</div>
                   {grp.rows.map(([area, note, desk]) => (
                     <div key={area} style={{ padding: "12px 16px", borderBottom: "1px solid var(--color-border)", display: "grid", gridTemplateColumns: "1fr auto auto", gap: "8px", alignItems: "center" }}>
@@ -189,7 +189,7 @@ export default function PricePage() {
                 </div>
               ))}
             </div>
-            <div style={{ display: "flex", flexDirection: "column", gap: "8px", marginTop: "16px", padding: "16px 20px", background: "#fff", borderRadius: "var(--radius)", border: "1px solid var(--color-border)" }}>
+            <div style={{ display: "flex", flexDirection: "column", gap: "8px", marginTop: "16px", padding: "16px 20px", background: "#fff", borderRadius: 0, border: "1px solid var(--color-border)" }}>
               <p style={{ margin: 0, fontSize: "13.5px", color: "var(--color-text-soft)" }}>※ 往復送料はお客様負担となります。</p>
               <p style={{ margin: 0, fontSize: "13.5px" }}><strong style={{ color: "#c0392b" }}>⚠️ 着払いでのお送りはお受けできません。必ず元払いでお送りください。</strong></p>
               <p style={{ margin: 0, fontSize: "13.5px", color: "var(--color-text-soft)" }}>※ 離島など一部地域は別途追加送料が必要な場合があります。</p>

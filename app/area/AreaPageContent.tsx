@@ -44,7 +44,7 @@ const commonRequests = [
   { title: "ウイルス感染・セキュリティ", desc: "偽警告・フィッシング・マルウェアの駆除と再発防止の設定を行います。", icon: <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>, color: "#9b59d4", bg: "#f8f0ff" },
   { title: "インターネット・Wi-Fi設定", desc: "回線開通後の接続設定、Wi-Fiが繋がらない・遅いトラブルを解決します。", icon: <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2"><path d="M5 12.55a11 11 0 0 1 14.08 0"/><path d="M1.42 9a16 16 0 0 1 21.16 0"/><path d="M8.53 16.11a6 6 0 0 1 6.95 0"/><line x1="12" y1="20" x2="12.01" y2="20"/></svg>, color: "#2db87a", bg: "#f0fff8" },
   { title: "データ復旧・バックアップ", desc: "消してしまったデータの復旧、故障前のバックアップ体制づくりを支援します。", icon: <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2"><ellipse cx="12" cy="5" rx="9" ry="3"/><path d="M21 12c0 1.66-4 3-9 3s-9-1.34-9-3"/><path d="M3 5v14c0 1.66 4 3 9 3s9-1.34 9-3V5"/></svg>, color: "#3a73d1", bg: "#f0f5ff" },
-  { title: "新しいパソコンの初期設定", desc: "購入後のセットアップ、旧PCからのデータ移行までまとめて対応します。", icon: <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2"><rect x="2" y="3" width="20" height="14" rx="2"/><line x1="8" y1="21" x2="16" y2="21"/><line x1="12" y1="17" x2="12" y2="21"/></svg>, color: "#00b4d8", bg: "#f0faff" },
+  { title: "新しいパソコンの初期設定", desc: "購入後のセットアップ、旧PCからのデータ移行までまとめて対応します。", icon: <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2"><rect x="2" y="3" width="20" height="14"/><line x1="8" y1="21" x2="16" y2="21"/><line x1="12" y1="17" x2="12" y2="21"/></svg>, color: "#00b4d8", bg: "#f0faff" },
 ];
 
 export default function AreaPageContent({ area }: { area: AreaData }) {
@@ -127,8 +127,8 @@ export default function AreaPageContent({ area }: { area: AreaData }) {
           </div>
           <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fill, minmax(220px, 1fr))", gap: "12px", maxWidth: "980px", margin: "0 auto" }}>
             {area.districts.map((d) => (
-              <div key={d.name} style={{ background: "#fff", border: "1px solid var(--color-border)", borderRadius: "var(--radius-lg)", padding: "16px 20px", display: "flex", alignItems: "center", gap: "12px", boxShadow: "var(--shadow-sm)" }}>
-                <span style={{ flexShrink: 0, width: "28px", height: "28px", borderRadius: "50%", background: "var(--color-bg-tint)", color: "var(--color-primary)", display: "flex", alignItems: "center", justifyContent: "center" }}>
+              <div key={d.name} style={{ background: "#fff", border: "1px solid var(--color-border)", borderRadius: 0, padding: "16px 20px", display: "flex", alignItems: "center", gap: "12px", boxShadow: "var(--shadow-sm)" }}>
+                <span style={{ flexShrink: 0, width: "28px", height: "28px", borderRadius: 0, background: "var(--color-bg-tint)", color: "var(--color-primary)", display: "flex", alignItems: "center", justifyContent: "center" }}>
                   <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.5"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
                 </span>
                 <div>
@@ -153,9 +153,9 @@ export default function AreaPageContent({ area }: { area: AreaData }) {
           </div>
           <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fill, minmax(300px, 1fr))", gap: "20px" }}>
             {commonRequests.map((r) => (
-              <div key={r.title} style={{ background: "#fff", border: "1px solid var(--color-border)", borderRadius: "var(--radius-lg)", padding: "24px", boxShadow: "var(--shadow-sm)" }}>
+              <div key={r.title} style={{ background: "#fff", border: "1px solid var(--color-border)", borderRadius: 0, padding: "24px", boxShadow: "var(--shadow-sm)" }}>
                 <div style={{ display: "flex", alignItems: "center", gap: "12px", marginBottom: "12px" }}>
-                  <span style={{ flexShrink: 0, width: "40px", height: "40px", borderRadius: "10px", background: r.bg, color: r.color, display: "flex", alignItems: "center", justifyContent: "center" }}>{r.icon}</span>
+                  <span style={{ flexShrink: 0, width: "40px", height: "40px", borderRadius: 0, background: r.bg, color: r.color, display: "flex", alignItems: "center", justifyContent: "center" }}>{r.icon}</span>
                   <h3 style={{ fontSize: "16px", margin: 0 }}>{r.title}</h3>
                 </div>
                 <p style={{ fontSize: "14px", lineHeight: 1.8, color: "var(--color-text-soft)", margin: 0 }}>{r.desc}</p>
@@ -176,7 +176,7 @@ export default function AreaPageContent({ area }: { area: AreaData }) {
           </div>
           <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fit, minmax(280px, 1fr))", gap: "20px", maxWidth: "1000px", margin: "0 auto" }}>
             {area.points.map((p, i) => (
-              <div key={p.title} style={{ background: "#fff", border: "1px solid var(--color-border)", borderRadius: "var(--radius-lg)", padding: "26px 28px", boxShadow: "var(--shadow-sm)" }}>
+              <div key={p.title} style={{ background: "#fff", border: "1px solid var(--color-border)", borderRadius: 0, padding: "26px 28px", boxShadow: "var(--shadow-sm)" }}>
                 <div style={{ fontFamily: "var(--font-en)", fontSize: "13px", fontWeight: 800, color: "var(--color-primary)", marginBottom: "8px" }}>
                   {String(i + 1).padStart(2, "0")}
                 </div>
@@ -195,7 +195,7 @@ export default function AreaPageContent({ area }: { area: AreaData }) {
             <h2 style={{ fontSize: "clamp(22px, 3vw, 30px)", marginBottom: "12px" }}>{area.cityName}での料金の目安</h2>
             <p style={{ color: "var(--color-text-muted)", fontSize: "15px" }}>すべて税込価格です。作業内容により変動する場合は事前にご案内します。</p>
           </div>
-          <div style={{ maxWidth: "760px", margin: "0 auto", background: "#fff", border: "1px solid var(--color-border)", borderRadius: "var(--radius-lg)", overflow: "hidden", boxShadow: "var(--shadow-sm)" }}>
+          <div style={{ maxWidth: "760px", margin: "0 auto", background: "#fff", border: "1px solid var(--color-border)", borderRadius: 0, overflow: "hidden", boxShadow: "var(--shadow-sm)" }}>
             <div style={{ display: "flex", justifyContent: "space-between", alignItems: "center", gap: "16px", padding: "18px 26px", background: "linear-gradient(135deg, #1e3a6f, #2c5fb8)", color: "#fff" }}>
               <div>
                 <div style={{ fontSize: "15px", fontWeight: 700 }}>{area.cityName}への出張費</div>
@@ -226,7 +226,7 @@ export default function AreaPageContent({ area }: { area: AreaData }) {
             <h2 style={{ fontSize: "clamp(22px, 3vw, 30px)", marginBottom: "12px" }}>店舗情報・アクセス</h2>
           </div>
           <div style={{ display: "grid", gridTemplateColumns: "1fr 1fr", gap: "32px", alignItems: "start", maxWidth: "980px", margin: "0 auto" }} className="info-layout">
-            <div style={{ background: "#fff", borderRadius: "var(--radius-lg)", overflow: "hidden", border: "1px solid var(--color-border)", boxShadow: "var(--shadow-sm)" }}>
+            <div style={{ background: "#fff", borderRadius: 0, overflow: "hidden", border: "1px solid var(--color-border)", boxShadow: "var(--shadow-sm)" }}>
               <div style={{ padding: "20px 28px", background: "linear-gradient(135deg, #1e3a6f, #2c5fb8)", color: "#fff" }}>
                 <h3 style={{ fontSize: "17px", color: "#fff", margin: 0 }}>パソコン修理・設定 BULLCOM</h3>
               </div>
@@ -238,7 +238,7 @@ export default function AreaPageContent({ area }: { area: AreaData }) {
                 <span style={{ fontSize: "13px", color: "var(--color-text-muted)" }}>※ご来店の際は事前にお電話またはLINEでご連絡いただくとスムーズです。</span>
               </div>
             </div>
-            <div style={{ background: "#fff", borderRadius: "var(--radius-lg)", overflow: "hidden", border: "1px solid var(--color-border)", boxShadow: "var(--shadow-sm)" }}>
+            <div style={{ background: "#fff", borderRadius: 0, overflow: "hidden", border: "1px solid var(--color-border)", boxShadow: "var(--shadow-sm)" }}>
               <div style={{ padding: "20px 28px", background: "linear-gradient(135deg, #2db87a, #1a8a58)", color: "#fff" }}>
                 <h3 style={{ fontSize: "17px", color: "#fff", margin: 0 }}>{area.cityName}からのアクセス</h3>
               </div>
@@ -259,7 +259,7 @@ export default function AreaPageContent({ area }: { area: AreaData }) {
           </div>
           <div style={{ display: "flex", flexDirection: "column", gap: "16px" }}>
             {area.faqs.map((f) => (
-              <div key={f.q} style={{ background: "#fff", border: "1px solid var(--color-border)", borderRadius: "var(--radius-lg)", padding: "24px 28px", boxShadow: "var(--shadow-sm)" }}>
+              <div key={f.q} style={{ background: "#fff", border: "1px solid var(--color-border)", borderRadius: 0, padding: "24px 28px", boxShadow: "var(--shadow-sm)" }}>
                 <h3 style={{ fontSize: "15.5px", margin: "0 0 10px", display: "flex", gap: "10px", alignItems: "flex-start" }}>
                   <span style={{ flexShrink: 0, color: "var(--color-primary)", fontFamily: "var(--font-en)", fontWeight: 800 }}>Q.</span>
                   {f.q}
@@ -288,7 +288,7 @@ export default function AreaPageContent({ area }: { area: AreaData }) {
             {area.relatedPosts.map((p) => (
               <Link key={p.slug} href={`/blog/${p.slug}`} style={{
                 display: "flex", alignItems: "center", gap: "12px",
-                background: "#fff", border: "1px solid var(--color-border)", borderRadius: "var(--radius-lg)",
+                background: "#fff", border: "1px solid var(--color-border)", borderRadius: 0,
                 padding: "16px 20px", textDecoration: "none", color: "var(--color-text)", boxShadow: "var(--shadow-sm)",
               }}>
                 <span style={{ flexShrink: 0, color: "var(--color-primary)" }}>

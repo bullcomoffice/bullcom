@@ -108,7 +108,7 @@ const jsonLd = [
 const card: React.CSSProperties = {
   background: "#fff",
   border: "1px solid var(--color-border)",
-  borderRadius: "var(--radius-lg)",
+  borderRadius: 0,
   padding: "28px 32px",
   marginBottom: "28px",
 };
@@ -307,11 +307,11 @@ export default function BootRepairPage() {
       <style>{`
         .boot-repair p { line-height: 1.9; }
         .boot-repair__h2 { font-size: 22px; margin: 48px 0 16px; padding-left: 12px; border-left: 4px solid var(--color-primary); }
-        .boot-repair__offer { background: linear-gradient(135deg, #0b2853, #1d56a8); color: #fff; border-radius: var(--radius-lg); padding: 32px; box-shadow: var(--shadow-lg); }
+        .boot-repair__offer { background: linear-gradient(135deg, #0b2853, #1d56a8); color: #fff; border-radius: 0; padding: 32px; box-shadow: var(--shadow-lg); }
         .boot-repair__offer-lead { font-size: 20px; font-weight: 700; margin: 0 0 20px; text-align: center; }
         .boot-repair__offer-lead strong { color: #fcd34d; }
         .boot-repair__offer-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px; margin-bottom: 14px; }
-        .boot-repair__offer-grid > div { background: rgba(255,255,255,.1); border: 1px solid rgba(255,255,255,.25); border-radius: 12px; padding: 16px 10px; text-align: center; }
+        .boot-repair__offer-grid > div { background: rgba(255,255,255,.1); border: 1px solid rgba(255,255,255,.25); border-radius: 0; padding: 16px 10px; text-align: center; }
         .boot-repair__offer-grid small { display: block; font-size: 12px; color: #cfe0fa; margin-bottom: 4px; }
         .boot-repair__offer-grid b { font-family: var(--font-en); font-size: 30px; font-weight: 800; line-height: 1.2; }
         .boot-repair__offer-grid b span { font-size: 13px; font-weight: 700; margin-left: 2px; }
@@ -320,40 +320,40 @@ export default function BootRepairPage() {
         .boot-repair__actions { display: flex; flex-wrap: wrap; gap: 12px; justify-content: center; }
         .boot-repair__actions .btn { padding: 14px 24px; font-size: 15px; justify-content: center; }
         .boot-repair__offer-ship { color: #fcd34d; font-weight: 700; text-decoration: underline; white-space: nowrap; }
-        .boot-repair__ship { margin: 28px 0 0; background: #fffbea; border: 3px solid #f59e0b; border-radius: var(--radius-lg); padding: 28px 32px; scroll-margin-top: 90px; }
-        .boot-repair__ship-label { display: inline-block; background: #f59e0b; color: #fff; font-weight: 700; font-size: 13px; padding: 3px 12px; border-radius: 999px; margin: 0 0 8px; }
+        .boot-repair__ship { margin: 28px 0 0; background: #fffbea; border: 3px solid #f59e0b; border-radius: 0; padding: 28px 32px; scroll-margin-top: 90px; }
+        .boot-repair__ship-label { display: inline-block; background: #f59e0b; color: #fff; font-weight: 700; font-size: 13px; padding: 3px 12px; border-radius: 0; margin: 0 0 8px; }
         .boot-repair__ship-title { font-size: 26px; margin: 0 0 14px; color: #92400e; }
-        .boot-repair__ship-addr { background: #fff; border: 1px solid #fcd9a0; border-radius: var(--radius); padding: 20px 24px; margin-bottom: 18px; }
+        .boot-repair__ship-addr { background: #fff; border: 1px solid #fcd9a0; border-radius: 0; padding: 20px 24px; margin-bottom: 18px; }
         .boot-repair__ship-addr p { margin: 0; line-height: 1.6; }
         .boot-repair__ship-zip { font-size: 16px; font-weight: 700; }
         .boot-repair__ship-line { font-size: 22px; font-weight: 800; color: var(--color-text); margin: 2px 0 6px !important; }
         .boot-repair__ship-name { font-size: 18px; font-weight: 700; }
         .boot-repair__ship-tel { font-size: 15px; color: var(--color-text-soft); margin-top: 4px !important; }
-        .boot-repair__ship-copy { margin-top: 14px; background: #92400e; color: #fff; border: 0; border-radius: var(--radius); padding: 10px 18px; font-size: 14px; font-weight: 700; cursor: pointer; }
+        .boot-repair__ship-copy { margin-top: 14px; background: #92400e; color: #fff; border: 0; border-radius: 0; padding: 10px 18px; font-size: 14px; font-weight: 700; cursor: pointer; }
         .boot-repair__ship-copy:hover { background: #78350f; }
         .boot-repair__ship-steps { list-style: decimal; margin: 0; padding-left: 24px; line-height: 1.9; font-size: 15px; }
         .boot-repair__mid-note a, .boot-repair__info a[href="#shipping"] { color: #b45309; font-weight: 700; }
-        .boot-repair__screen { background: #000; color: #f2f2f2; border-radius: var(--radius); padding: 32px 20px; text-align: center; margin: 20px 0; }
+        .boot-repair__screen { background: #000; color: #f2f2f2; border-radius: 0; padding: 32px 20px; text-align: center; margin: 20px 0; }
         .boot-repair__screen p { margin: 0 0 14px; font-size: 15px; line-height: 1.7; }
         .boot-repair__screen .boot-repair__screen-log { margin: 22px 0 0; font-size: 12px; color: #bbb; word-break: break-all; }
         .boot-repair__list { padding-left: 22px; line-height: 2; margin-bottom: 16px; }
-        .boot-repair__video { width: 100%; aspect-ratio: 16 / 9; background: #000; border: 0; border-radius: var(--radius); display: block; margin-bottom: 10px; }
-        .boot-repair__timeline { list-style: none; padding: 16px 20px; margin: 0 0 8px; background: var(--color-bg-soft); border: 1px solid var(--color-border); border-radius: var(--radius); font-size: 14px; line-height: 1.9; }
+        .boot-repair__video { width: 100%; aspect-ratio: 16 / 9; background: #000; border: 0; border-radius: 0; display: block; margin-bottom: 10px; }
+        .boot-repair__timeline { list-style: none; padding: 16px 20px; margin: 0 0 8px; background: var(--color-bg-soft); border: 1px solid var(--color-border); border-radius: 0; font-size: 14px; line-height: 1.9; }
         .boot-repair__timeline li { display: grid; grid-template-columns: 80px 1fr; gap: 8px; }
         .boot-repair__timeline span { font-family: var(--font-en); font-weight: 700; color: var(--color-primary-dark); }
         .boot-repair__checks { list-style: none; padding: 0; margin: 0; line-height: 1.9; }
         .boot-repair__checks li { position: relative; padding-left: 30px; margin-bottom: 8px; }
-        .boot-repair__checks li::before { content: "✓"; position: absolute; left: 0; top: 0; width: 22px; height: 22px; border-radius: 50%; background: #2db87a; color: #fff; font-size: 13px; font-weight: 800; display: flex; align-items: center; justify-content: center; margin-top: 4px; }
-        .boot-repair__warn { background: #fff5f5; border: 1px solid #f3c2c2; border-left: 4px solid #d94a4a; border-radius: var(--radius); padding: 24px 28px; margin: 48px 0 0; }
+        .boot-repair__checks li::before { content: "✓"; position: absolute; left: 0; top: 0; width: 22px; height: 22px; border-radius: 0; background: #2db87a; color: #fff; font-size: 13px; font-weight: 800; display: flex; align-items: center; justify-content: center; margin-top: 4px; }
+        .boot-repair__warn { background: #fff5f5; border: 1px solid #f3c2c2; border-left: 4px solid #d94a4a; border-radius: 0; padding: 24px 28px; margin: 48px 0 0; }
         .boot-repair__warn h2 { font-size: 19px; color: #b93030; margin: 0 0 10px; }
         .boot-repair__warn ul { padding-left: 22px; line-height: 2; margin: 0 0 12px; }
-        .boot-repair__faq details { border: 1px solid var(--color-border); border-radius: var(--radius); padding: 16px 20px; margin-bottom: 10px; background: #fff; }
+        .boot-repair__faq details { border: 1px solid var(--color-border); border-radius: 0; padding: 16px 20px; margin-bottom: 10px; background: #fff; }
         .boot-repair__faq summary { font-weight: 700; cursor: pointer; line-height: 1.7; }
         .boot-repair__faq details p { margin: 12px 0 0; font-size: 15px; color: var(--color-text-soft); }
-        .boot-repair__contact { margin-top: 48px; background: var(--color-bg-soft); border: 1px solid var(--color-border); border-radius: var(--radius-lg); padding: 32px; text-align: center; }
+        .boot-repair__contact { margin-top: 48px; background: var(--color-bg-soft); border: 1px solid var(--color-border); border-radius: 0; padding: 32px; text-align: center; }
         .boot-repair__contact h2 { font-size: 22px; margin: 0 0 10px; }
         .boot-repair__contact > p { margin: 0 0 20px; }
-        .boot-repair__mid { margin: 32px 0 0; background: #f0f5ff; border: 1px solid #cddcf5; border-radius: var(--radius-lg); padding: 24px; text-align: center; }
+        .boot-repair__mid { margin: 32px 0 0; background: #f0f5ff; border: 1px solid #cddcf5; border-radius: 0; padding: 24px; text-align: center; }
         .boot-repair__mid-lead { font-weight: 700; font-size: 17px; margin: 0 0 14px; color: var(--color-primary-dark); }
         .boot-repair__mid-note { font-size: 13px; color: var(--color-text-soft); margin: 12px 0 0; }
         .boot-repair__form-btn { background: #fff; }
