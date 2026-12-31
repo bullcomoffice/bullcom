@@ -1,7 +1,7 @@
 ---
 title: Windows 11が起動しない「自動修復」ループ、12月の更新（KB5135566）で修正｜すでに起動しないパソコンはどうする？
 category: 更新情報
-publish: false
+publish: true
 id: dd96fi5_9
 ---
 
