@@ -142,10 +142,9 @@ export default function ServicesPage() {
                 <div style={{ display: "flex", flexDirection: "column", gap: "24px" }}>
                   {[
                     {
-                      label: "よくある修理サービス", color: "#3a73d1",
+                      label: "部品交換", color: "#3a73d1",
                       icon: <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2"><path d="M14.7 6.3a4 4 0 0 0-5.4 5.2L3 17.8V21h3.2l6.3-6.3a4 4 0 0 0 5.2-5.4l-2.5 2.5-2.5-.5-.5-2.5z"/></svg>,
                       items: [
-                        ["自動修復ループの修理（Windows 11が起動しない）", "¥16,500", "/boot-repair"],
                         ["SSD交換（500GB・データ移行込み）", "¥33,000〜"],
                       ],
                     },
@@ -195,11 +194,9 @@ export default function ServicesPage() {
                       </div>
                       {/* アイテム */}
                       <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fill, minmax(260px, 1fr))" }}>
-                        {cat.items.map(([name, price, href], i) => (
+                        {cat.items.map(([name, price], i) => (
                           <div key={name} style={{ display: "flex", justifyContent: "space-between", alignItems: "center", padding: "14px 20px", borderBottom: i < cat.items.length - 1 ? "1px solid var(--color-border)" : "none", gap: "12px" }}>
-                            <span style={{ fontSize: "14.5px", color: "var(--color-text)" }}>
-                              {href ? <Link href={href} style={{ color: "var(--color-primary-dark)", fontWeight: 700, textDecoration: "underline" }}>{name}</Link> : name}
-                            </span>
+                            <span style={{ fontSize: "14.5px", color: "var(--color-text)" }}>{name}</span>
                             <span style={{ fontFamily: "var(--font-en)", fontWeight: 700, color: cat.color, fontSize: "15px", flexShrink: 0 }}>{price}</span>
                           </div>
                         ))}
