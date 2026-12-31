@@ -146,12 +146,6 @@ export default function ServicesPage() {
                       icon: <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2"><path d="M14.7 6.3a4 4 0 0 0-5.4 5.2L3 17.8V21h3.2l6.3-6.3a4 4 0 0 0 5.2-5.4l-2.5 2.5-2.5-.5-.5-2.5z"/></svg>,
                       items: [
                         ["自動修復ループの修理（Windows 11が起動しない）", "¥16,500", "/boot-repair"],
-                      ],
-                    },
-                    {
-                      label: "部品交換", color: "#2db87a",
-                      icon: <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2"><rect x="4" y="3" width="16" height="18" rx="2"/><path d="M8 7h8"/><path d="M8 11h8"/><circle cx="12" cy="16.5" r="1"/></svg>,
-                      items: [
                         ["SSD交換（500GB・データ移行込み）", "¥33,000〜"],
                       ],
                     },
