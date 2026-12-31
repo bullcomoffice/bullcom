@@ -156,6 +156,24 @@ async function run() {
     check("郵送送料の旧表記なし", found.length === 0, found.length ? `残っている: ${found.join(" ")}` : `${paths.length}ページ確認`);
   });
 
+  // サイトマップに載っているブログ記事が、すべて実際に開けるか。
+  // 2026-12、記事のページを新しい順の100本しか作っておらず、古い37本（プリンターの記事など）が
+  // サイトマップには載ったまま404になっていた。そのときはほかの項目が全部PASSで気づけなかった。
+  await guard("ブログ記事がすべて200", async () => {
+    const sm = await get("/sitemap.xml", { redirect: "follow" });
+    const urls = [...sm.body.matchAll(/<loc>([^<]*\/blog\/[^<]+)<\/loc>/g)].map((m) => m[1]);
+    const bad = [];
+    for (let i = 0; i < urls.length; i += 8) {
+      const res = await Promise.all(urls.slice(i, i + 8).map(async (u) => {
+        const r = await fetch(u, { method: "HEAD", redirect: "manual" });
+        return r.status === 200 ? null : `${u.replace(BASE, "")}(${r.status})`;
+      }));
+      bad.push(...res.filter(Boolean));
+    }
+    check("ブログ記事がすべて200", urls.length > 0 && bad.length === 0,
+      bad.length ? `${bad.length}/${urls.length}本が開けない: ${bad.slice(0, 5).join(" ")}${bad.length > 5 ? " …" : ""}` : `${urls.length}本確認`);
+  });
+
   // ---- レポート生成 ----
   const now = new Date().toISOString().slice(0, 16).replace("T", " ") + " UTC";
   const passed = results.filter((r) => r.ok).length;
